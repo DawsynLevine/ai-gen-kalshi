@@ -1,0 +1,19 @@
+{
+  "code": "CHRISTMAS",
+  "bonus": "$50",
+  "bonusSpoken": "fifty",
+  "trade": "$25",
+  "disclaimer": [
+    "AD · 18+ · NEW USERS ONLY · [CONFIRM ELIGIBILITY]",
+    "BONUS PAID AS TRADING CREDIT · TERMS APPLY · [CONFIRM]",
+    "NOT FINANCIAL ADVICE · TRADING INVOLVES RISK OF LOSS"
+  ],
+  "elevenlabs": {
+    "voiceId": "pNInz6obpgDQGcFmaJgB",
+    "modelId": "eleven_multilingual_v2",
+    "stability": 0.45,
+    "similarityBoost": 0.8,
+    "style": 0.15
+  },
+  "musicVolume": 0.12
+}

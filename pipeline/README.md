@@ -1,0 +1,55 @@
+# Kalshi daily video pipeline
+
+Turns a story script (JSON) into a finished, postable 9:16 MP4 in the IMG_1478 style: monochrome documentary look, AI voiceover, word-by-word karaoke captions, AD tag, CHRISTMAS end card, plus a ready-to-paste post caption. About 20 seconds per video.
+
+## One-time setup
+1. **ElevenLabs key:** in the Claude app, open this session's cloud environment menu (title bar) → **ai-gen-kalshi** → **Edit** → **Network secrets**. Add one for host `api.elevenlabs.io`, header `xi-api-key`, with your key as the value. Then start a **new session** in the ai-gen-kalshi environment, because new sessions pick it up.
+2. **Voice:** set `elevenlabs.voiceId` in `config.json` to the voice you want (copy the ID from your ElevenLabs Voices page). The default is a stock voice.
+3. **Promo terms:** check `bonus`, `bonusSpoken` and the `disclaimer` lines in `config.json` against Kalshi's current offer. Your brief says $50; your example video says $55.
+4. **Music (optional):** drop royalty-free tracks you have rights to into `music/`. A random one is mixed in quietly under the voice.
+
+## Daily use
+```
+npm install                                   # first time in a new session
+node build.js scripts/2026-12-20              # builds every script in the folder
+```
+Output goes to `out/2026-12-20/`: one `.mp4` and one `.txt` (post caption with #ad and disclaimer) per script.
+
+Flags:
+- `--draft`: no voice; silent video with estimated timing, for checking visuals before spending credits.
+- `--allow-unverified`: build anyway; the file name gets an `UNVERIFIED-` prefix. **Never post those.**
+
+## Safety gates (built in)
+A script is **skipped** unless:
+- every entry in `facts` has `"verified": true` (with a `source`);
+- the voiceover has no `[PLACEHOLDER]` text left;
+- it has AD-tagged promo scenes and an `endcard` scene (disclaimer).
+
+## Script format
+See `scripts/examples/the-lawsuit.json`. Each scene has a `vo` line (spoken and captioned) and a `visual` list, laid out top to bottom:
+
+| type | fields | shows |
+|---|---|---|
+| `label` | `text` | small boxed label (dates, names) |
+| `big` | `text`, `size` | glowing monospace headline or number |
+| `sub` | `text` | tiny spaced caption line |
+| `icon` | `icon`, `size`, `label` | one line icon |
+| `icons` | `items: [{icon,label}]` | row of 2–3 icons |
+| `box` | `text` | outlined name box (e.g. KALSHI) |
+| `stamp` | `text` | tilted white stamp (DENIED, SOLD, GUILTY) |
+| `chart` | `dir`: up, down, crash | self-drawn line chart |
+| `bars` | `a:{h,label}`, `b:{h,label}` | before/after bars |
+| `versus` | `left`, `right`, `icon` | figure vs icon |
+| `phone`, `figure` (`gray`, `arms`, `tag`), `crowd` | | stage elements |
+| `bonus`, `code`, `trade`, `endcard` | | promo blocks (filled from config) |
+
+Icons: ballot, court, gavel, cloud, snow, chart, chartdown, pct, coin, trophy, news, bank, rocket, clock, calendar, phone, building, thermo.
+
+Scene options: `"flash": true` (white bloom on a big turn), `"ad": true` (AD tag; use on every promo scene).
+Tokens: `{CODE}`, `{BONUS}`, `{BONUS_SPOKEN}`, `{TRADE}` are filled from config.
+
+## Story rules (what keeps this postable)
+- Real stories only, every number sourced. If a fact can't be verified, cut it.
+- Pivot line into the promo ("this one's in plain sight"), then: code → trade $25 / get bonus → risk line → end card.
+- No income claims, no "free money," no "guaranteed," no copy-trading-to-profit claims.
+- Vary the story and hook for each account; don't post the same video on 10 accounts.

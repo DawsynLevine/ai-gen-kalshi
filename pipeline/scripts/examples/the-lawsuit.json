@@ -1,0 +1,42 @@
+{
+  "title": "The Lawsuit: Kalshi v. CFTC",
+  "postCaption": "Kalshi sued its own regulator. And won.",
+  "facts": [
+    { "claim": "2020: Kalshi approved by the CFTC as a designated contract market", "source": "", "verified": false },
+    { "claim": "Kalshi describes itself as the first federally regulated exchange for event contracts", "source": "", "verified": false },
+    { "claim": "2023: the CFTC blocked Kalshi's congressional-control contracts", "source": "", "verified": false },
+    { "claim": "Kalshi sued the CFTC", "source": "", "verified": false },
+    { "claim": "September 2024: a federal judge in D.C. ruled for Kalshi", "source": "", "verified": false },
+    { "claim": "October 2024: election contracts went live before the election", "source": "", "verified": false }
+  ],
+  "scenes": [
+    { "vo": "In 2020, Kalshi became the first federally regulated exchange built for one thing:",
+      "visual": [{ "type": "label", "text": "2020" }, { "type": "big", "text": "FIRST", "size": 170 }, { "type": "sub", "text": "CFTC-REGULATED EXCHANGE" }, { "type": "figure" }] },
+    { "vo": "trading on whether real-world events happen.",
+      "visual": [{ "type": "label", "text": "2020" }, { "type": "box", "text": "KALSHI" }, { "type": "sub", "text": "EVENT CONTRACTS" }, { "type": "figure" }] },
+    { "vo": "Weather. Inflation. Interest rates. Yes, or no.",
+      "visual": [{ "type": "label", "text": "MARKETS" }, { "type": "icons", "items": [{ "icon": "cloud", "label": "WEATHER" }, { "icon": "chart", "label": "INFLATION" }, { "icon": "pct", "label": "RATES" }] }, { "type": "big", "text": "YES / NO", "size": 120 }] },
+    { "vo": "Then, in 2023, it asked to list one more market. Elections.",
+      "visual": [{ "type": "label", "text": "2023" }, { "type": "icon", "icon": "ballot", "size": 260 }] },
+    { "vo": "The regulator said no.", "flash": true,
+      "visual": [{ "type": "label", "text": "CFTC · 2023" }, { "type": "icon", "icon": "ballot", "size": 260 }, { "type": "stamp", "text": "DENIED" }] },
+    { "vo": "So Kalshi did something almost nobody does. It sued its own regulator.",
+      "visual": [{ "type": "label", "text": "KALSHI v. CFTC" }, { "type": "versus", "left": "KALSHI", "right": "CFTC", "icon": "court" }] },
+    { "vo": "In September 2024, a federal judge ruled in Kalshi's favor.", "flash": true,
+      "visual": [{ "type": "label", "text": "SEPTEMBER 2024" }, { "type": "icon", "icon": "gavel", "size": 240 }, { "type": "sub", "text": "FEDERAL COURT · D.C." }, { "type": "stamp", "text": "RULED FOR KALSHI" }] },
+    { "vo": "Weeks later, right before the election, Americans could legally trade on who would win.",
+      "visual": [{ "type": "label", "text": "OCTOBER 2024" }, { "type": "sub", "text": "ELECTION MARKETS GO LIVE" }, { "type": "chart", "dir": "up" }] },
+    { "vo": "Most money stories happen far away from you.",
+      "visual": [{ "type": "icon", "icon": "coin", "size": 140 }, { "type": "crowd" }] },
+    { "vo": "This one's in plain sight.", "ad": true,
+      "visual": [{ "type": "label", "text": "IN PLAIN SIGHT" }, { "type": "phone" }] },
+    { "vo": "Kalshi has a new-user bonus. Sign up with the code {CODE}.", "ad": true,
+      "visual": [{ "type": "label", "text": "NEW USER BONUS" }, { "type": "bonus" }, { "type": "code" }] },
+    { "vo": "Trade twenty-five dollars, and get a {BONUS_SPOKEN}-dollar bonus.", "ad": true,
+      "visual": [{ "type": "trade" }, { "type": "figure" }] },
+    { "vo": "It's still trading. You can lose money. Terms apply.", "ad": true,
+      "visual": [{ "type": "label", "text": "RISK" }, { "type": "big", "text": "TERMS APPLY", "size": 92 }, { "type": "sub", "text": "YOU CAN LOSE MONEY TRADING" }, { "type": "figure", "gray": true }] },
+    { "vo": "Link in bio.", "ad": true,
+      "visual": [{ "type": "endcard" }] }
+  ]
+}

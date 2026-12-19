@@ -1,0 +1,9 @@
+{
+  "name": "kalshi-video-pipeline",
+  "private": true,
+  "scripts": { "build": "node build.js" },
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "^5.0.0",
+    "@fontsource/montserrat": "^5.0.0"
+  }
+}
