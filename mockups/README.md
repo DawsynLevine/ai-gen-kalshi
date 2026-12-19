@@ -15,6 +15,7 @@ Each folder is one finished video design:
 | 06-before-its-gone | Before It's Gone | Red |
 | 07-most-people-scroll-past | Most People Scroll Past This | Red on grayscale |
 | 08-full-story-opinions-have-a-price | **Full Story: Opinions Have A Price** (90 s, includes script.md) | Gold |
+| 09-the-lawsuit | **The Lawsuit: Kalshi v. CFTC** (documentary style from IMG_1478, includes script.md) | Monochrome |
 
 Full write-up: `../kalshi-christmas-promo-mockups.md`.
 
