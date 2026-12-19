@@ -1,291 +1,252 @@
-# Kalshi AI-Generated Video Mock-Ups: Full Concept Set
+# Kalshi AI-Generated Video Mock-Ups (v2: matched to your references)
 
-**Status of the style reference:** The folder "ai-gen kalshi vids landonxdawsyn" could not be opened. It was not in this cloud session, and no computer was connected to share it. Every style rule below is an **assumed stand-in**: the look most common in faceless AI-generated prediction-market shorts. Each rule marked ⚑ should be checked against the real videos and corrected before production. The concepts, scene flows and compliance layer do not depend on the references and can be used as they are.
+**References studied:** three uploaded MP4s.
+- **Ref A**: vertical 720×1280, 51 s, gold accent, the "gift money to your kid" explainer.
+- **Ref B**: horizontal 1024×576, 67 s, pure white/grayscale, "thoughts about money / odds it works."
+- **Ref C**: horizontal 1024×576, 115 s, red accent, "7 keys / dreamers vs achievers."
 
----
-
-## 0. Style System (assumed, applies to every mock-up)
-
-### Pacing and cut rhythm ⚑
-- Format: 9:16 vertical, 1080×1920, 20–40 s.
-- Hook within the **first 1.5 s**. The first cut lands by **0:02**.
-- Average shot length is **1.0–1.8 s** in the body. The longest hold (2.5–3 s) is saved for the "number reveal" moment.
-- Cuts land on beats of a low, pulsing trap or ambient track at about 140 BPM, with a sub-bass drop on each probability reveal.
-- Every video ends on a hard cut to the question card. There is no fade-out, so the video loops cleanly.
-
-### Caption and text treatment ⚑
-- **Spoken captions:** bold condensed sans (e.g. Montserrat ExtraBold / Inter Black), white with a 6 px black stroke, centered at about 62% of frame height. Max 3 words on screen, word-by-word pop-in with a 0.08 s scale bounce. The **keyword** in each line turns brand-green.
-- **Data text (odds, percentages):** monospaced or tabular figures, large (180–240 pt), count-up animation from 0 to the value in 0.6 s.
-- **Question cards:** "What's the chance…?" set in sentence case on a dark panel with a thin green outline.
-- **Placeholder rule:** every live figure appears in square brackets in the edit file, e.g. `[XX%]`, `[MARKET NAME]`, `[DATE]`, until it is swapped for a verified, timestamped value.
-
-### Transitions ⚑
-- Mostly **hard cuts**.
-- Accents: whip-pan blur (4 frames), quick zoom-punch (scale 100→115% over 3 frames) on reveals, and a glitch/RGB-split (2–3 frames) when the "odds shift."
-- No star wipes, no slow dissolves.
-
-### Color and graphic style ⚑
-- Base: near-black (#0B0F0E) backgrounds, high-contrast AI footage graded slightly teal-shadow / warm-highlight.
-- Accent: one green for "Yes / up" and one muted red-coral for "No / down". These are used only on data elements.
-- Graphics: thin-line probability bars, a ticker-tape strip, a minimal line chart that "draws" itself. No 3D charts, no clip-art.
-- Light film grain (about 3%) over AI footage to hide generation artifacts and unify the clips.
-
-### Layout and framing ⚑
-- Safe zones: keep text out of the top 220 px and bottom 380 px (platform UI).
-- AI footage fills the frame. Data graphics sit in a **lower-middle card**, never covering faces or subjects.
-- Slow push-in (100→108%) on every AI shot so nothing feels static.
-
-### Tone ⚑
-- Curious and fast. It reads like a sharp friend explaining a headline, not a hype trader.
-- The voice asks questions ("What's the market saying?") instead of making claims ("This will happen").
-- Voiceover: a confident AI voice, slightly quick, no shouting.
-
-### Standard compliance layer (in every video)
-- **End-card disclaimer (min. 2 s, legible):** "Illustrative figures. Market prices change constantly and are not predictions or advice. Trading involves risk of loss. 18+. Availability varies by location."
-- **On-screen tag** whenever a number appears: small `ILLUSTRATIVE` or `PRICE AS OF [DATE/TIME]` label next to it.
-- **Language to avoid:** "guaranteed," "free money," "easy win," "lock," "can't lose," "you'll make," "sure thing."
-- **Disclosure:** If the content is paid, affiliated, or uses a referral link, show `#ad` / "Paid partnership" in the caption and on-screen. If not affiliated, avoid making the Kalshi logo look like official branding, and use the name only to describe the platform. Check Kalshi's current creator and brand guidelines before publishing.
-- **Explaining prices:** A market price (e.g. 62¢) reflects what traders are currently willing to pay, which some read as an implied probability. It is not a forecast from Kalshi or from you. Say it this way at least once per video.
+**Conflicts and assumptions:** Ref A is vertical with word-by-word captions. Refs B and C are horizontal with headline text and no word captions. Every mock-up below is **vertical 9:16** (Ref A's format, since the accounts are TikTok, Instagram and Facebook), but uses the **headline-label system from B and C** for on-screen structure. The three references each use one accent color (gold / none / red). Kalshi content uses **one accent per video**, with gold or red chosen by the concept, as listed in each mock-up.
 
 ---
 
-## Mock-Up 1: "What Are The Odds?" (Flagship Series Format)
+## 0. Style System (pulled from the references)
 
-**Concept:** A repeatable series template. Each episode takes one real-world event market and asks, "What's the chance of X?" AI visuals dramatize the event, then the market's implied probability is revealed.
+### The world
+- **Pure black stage** (#000–#0A0A0A) with a soft vertical **spotlight cone** from the top, centered on the main character.
+- A thin **dashed ground line** runs across the lower third. Everything stands on it.
+- Sparse **floating bokeh/dust particles** drift slowly (strongest in Ref A).
+- **No photo-real footage.** Everything is minimal 2D/2.5D motion graphics rendered as if lit.
 
-**Hook (0:00–0:02):** Black frame → caption slams in: **"What's the chance [EVENT] happens?"** Sub-bass hit.
+### The characters
+- **Faceless glowing white "pawn" figures:** a round head on a bell/cone body, with a soft bloom glow. No faces or clothes, and no hands or arms except for simple gesture arms when needed (Ref B pointing, Ref C arms raised).
+- Supporting figures are **dimmed to gray** (the crowd, "others," "you on day 1"). The hero figure is always the brightest object.
+- Small **pill tags** label figures: `MOM`, `DAD`, `KID`, `RICH PARENT`, `YOU, NOW`, `ACHIEVER`.
 
-**On-screen visuals and text:**
-- AI footage dramatizing the event (e.g. a stormy coastline for a weather market, an empty stadium under lights for a sports market).
-- Probability card: large count-up `[XX%]` + label "market-implied chance" + `PRICE AS OF [DATE/TIME]`.
-- Yes/No split bar: green `Yes [XX¢]` / red `No [XX¢]`.
+### Text treatment (two layers)
+1. **Data block, top center:** a tiny letter-spaced uppercase label (`GIFTED THIS YEAR`, `ODDS IT WORKS`, `YEARS OBSESSED`) over a **huge bold number** that **counts up / ticks** live (`$15,223 → $20,000`, `122 → 2,223`, `6% → 50%`).
+2. **Headline line:** bold uppercase sans (Montserrat ExtraBold-style). One or two words are switched to the accent color: "DREAMERS VS **ACHIEVERS**", "DECIDE **EXACTLY** WHAT YOU WANT", "VAGUE GOAL = **VAGUE RESULTS**".
+- **Spoken captions (Ref A):** **one word at a time**, lower-middle, white. Key nouns and numbers in the accent color, and negation words ("not", "isn't", "wait") in **red**.
+- **Equation headlines** are a signature: `X = Y`, `X VS Y`, `X + Y`, `X → Y → $`.
+- **Strikethrough** for busting myths ("~~MAGIC?~~ ⊗", "~~I WANT TO BE RICH~~").
 
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | Black → hook caption | "What's the chance [EVENT] happens?" |
-| 2 | 0:02–0:06 | 3 rapid AI shots of the event setting, push-ins | VO: "People are trading on this right now." |
-| 3 | 0:06–0:10 | Ticker strip scrolls across a city skyline | Caption: "[MARKET NAME]" |
-| 4 | 0:10–0:14 | Zoom-punch → probability count-up `[XX%]` | VO: "The market prices it at about [XX] percent." |
-| 5 | 0:14–0:19 | Yes/No bar animates in | VO: "That's what traders are paying, not a prediction." |
-| 6 | 0:19–0:24 | AI shots of both outcomes, split-screen | Caption: "Yes? / No?" |
-| 7 | 0:24–0:27 | Question card | "Which side would you take?" |
-| 8 | 0:27–0:30 | End card + disclaimer | Standard compliance text |
+### Graphic vocabulary
+- Thin white **outline icons and boxes** with rounded corners: thought bubbles with $, cards, calendars, targets, scales, flags on a box, a staircase of numbered blocks.
+- **Bar charts** that grow bar by bar along the ground line, and **curves** that draw themselves (the "GROWTH" curve).
+- **Dotted arc paths** for things moving between figures (coins arcing from parent to kid, a ball thrown toward a flag).
+- **Accent fill only on the "answer"**: the 7th stair is red, the final total glows gold, the target center is red.
 
-**AI footage notes:** Generate 4–6 clips per episode: 2 "setting" establishing shots, 2 "outcome A / outcome B" shots, and 1 skyline/ticker plate that is reused across episodes for brand consistency. Prompt suffix for every clip: *"cinematic, 9:16, moody teal shadows, warm highlights, shallow depth of field, slow push-in, no text, no logos."*
+### Pacing and transitions
+- **Almost no hard cuts.** Scene detection found only 4 cuts in Ref A and none in Refs B or C. Each video is **one continuous animated stage** where elements **morph, slide in, fade and re-label** instead of cutting.
+- A **new visual beat about every 2–3 s**: a number ticks, a label swaps, a figure moves, the camera **slowly pans** along the ground line (Ref B's timeline pans `$10K → $1M → $10M`).
+- Transitions: cross-fade/dissolve of elements, camera pan or zoom along the stage, dimming the old figures to gray as new ones light up.
+- Sound: calm, confident narrator VO over a soft ambient/cinematic bed, with subtle "tick" and "whoosh" sounds on number changes (audio levels suggest VO-forward in Ref A).
+
+### Tone
+- **Calm, wise, quietly dramatic.** It reads like an explainer, not hype. It builds to a single reframe ("The part most people miss…", "Which hurts more?").
+- Ends on a **question or a single takeaway line**, not a hard sell.
+
+### Compliance layer (added for Kalshi; not in the refs)
+- Every live number on screen is a placeholder (`[XX%]`, `[MARKET NAME]`, `[DATE]`) with a tiny letter-spaced tag under it: `ILLUSTRATIVE` or `PRICE AS OF [DATE]`. It is styled exactly like the refs' small labels, so it fits the look.
+- **End card (≥2 s)** in the same small-caps style: *"Illustrative figures. Market prices change and are not predictions or advice. Trading involves risk of loss. 18+. Availability varies."*
+- Say at least once per video: **the price is what traders are paying, not a forecast.**
+- Never use "guaranteed," "free money," "lock," "can't lose," or "will make you rich." Ref C's headline "WILL MAKE YOU RICH" is exactly the kind of line to **avoid** for Kalshi content.
+- Add `#ad` / paid-partnership disclosure if sponsored or using a referral link. Don't use Kalshi's logo as if official unless you're an approved partner.
+
+### Making it with AI
+- Use AI for **voiceover, script variants and static asset generation** (figures, icons, backgrounds). Do the **motion in an editor** (After Effects, CapCut, Jitter or Canva motion). The refs' look depends on precise counting numbers and morphing labels, which text-to-video models do badly.
+- Build a **reusable asset kit once**: the pawn figure (white + gray states), spotlight, ground line, particle layer, pill tag, data-block template, headline template and icon set. Every mock-up below reuses it.
+- Image-prompt base for assets: *"minimal glowing white faceless pawn-shaped figure, soft bloom, pure black background, top spotlight cone, thin dashed floor line, floating dust particles, clean vector style, no text."*
+
+---
+
+## Mock-Up 1: "What's The Chance?" (Flagship Series)
+**Accent:** gold. **Length:** 35–45 s.
+
+**Concept:** One real event per episode. The hero figure stands under the spotlight while the market's implied probability is built up visually, like Ref A's gift-money build.
+
+**Hook (0:00–0:03):** Data block appears alone: label `WHAT'S THE CHANCE` → big number counts `0% → [XX%]`. One-word captions: "What's — the — chance…"
+
+| # | Time | Stage action | Text on screen | VO |
+|---|------|-------------|----------------|----|
+| 1 | 0:00–0:03 | Black → spotlight fades up, number counts up | `WHAT'S THE CHANCE` / `[XX%]` / `ILLUSTRATIVE` | "What's the chance [EVENT] happens?" |
+| 2 | 0:03–0:08 | Hero figure lights up on the ground line; a thought bubble with `?` pops above | Headline: `[MARKET NAME]` | "Thousands of people are putting a price on it." |
+| 3 | 0:08–0:14 | A coin token appears and splits into two halves; pill tags `YES [XX¢]` (gold) / `NO [XX¢]` (gray) | `1 CONTRACT = $1 OR $0` | "Each contract pays a dollar if it happens, zero if it doesn't." |
+| 4 | 0:14–0:20 | Gray crowd figures fade in on both sides, more on the Yes side | `YES` ←→ `NO` | "Right now, Yes trades around [XX] cents." |
+| 5 | 0:20–0:26 | Equation headline builds: `[XX]¢ = [XX]%`; "chance" word in gold | `PRICE = IMPLIED ODDS` | "So the crowd is pricing it at roughly [XX] percent." |
+| 6 | 0:26–0:32 | Small text "THE PART MOST PEOPLE MISS"; a strikethrough appears over `PREDICTION` | `~~PREDICTION~~` → `PRICE` | "That's not a prediction. It's just what people are paying." |
+| 7 | 0:32–0:37 | Camera pulls back; hero figure alone, glowing | Headline: `WOULD YOU TAKE **YES** OR **NO**?` | "Which side would you take?" |
+| 8 | 0:37–0:40 | Fade to end card | Compliance line | — |
+
+**Series template:** Only scenes 1, 2, 4 and 5 change per episode (the number, market name and crowd split). Everything else stays locked, which makes each episode fast to produce.
 
 ---
 
 ## Mock-Up 2: "The Odds Just Moved"
+**Accent:** red. **Length:** 30–40 s.
 
-**Concept:** A news-reaction format. Something happened in the news, and the market price shifted. The video shows the before and after, framed as "here's what changed," with no claim about what happens next.
+**Concept:** Something happened and the price jumped. It is built like Ref B's "ODDS IT WORKS 6% → 50%" beat: a figure throws, the arc lands, the number moves.
 
-**Hook:** Glitch transition on a chart line spiking. Caption: **"This market just moved [XX] points."**
+**Hook:** `ODDS` label, number sitting at `[START %]` then **snapping** to `[END %]` with a red flash. One word: "Moved."
 
-**On-screen visuals and text:**
-- A minimal line chart drawing itself from `[START %]` to `[END %]`, with a glitch/RGB-split at the jump point.
-- AI "newsroom" B-roll: glowing monitors, a hand scrolling a phone with blurred headlines (no readable fake headlines).
-- Lower-third: `[MARKET NAME] · [START %] → [END %] · [TIMEFRAME]`.
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:03 | Number snaps `[START %] → [END %]` | `[MARKET NAME]` / `[START %] → [END %]` | "This market just moved [XX] points." |
+| 2 | 0:03–0:09 | Hero figure stands; a flag on a box sits at the far right (the "Yes" outcome) | `PRICE AS OF [DATE]` | "Here's what happened." |
+| 3 | 0:09–0:16 | A news icon (outline newspaper/phone) drops onto the ground line | Pill tag: `[NEWS EVENT, 3–5 WORDS]` | One factual sentence about the news. |
+| 4 | 0:16–0:22 | Dotted arc launches from figure toward flag, lands closer than before | `BEFORE [START %]` (gray) → `AFTER [END %]` (red) | "Before, [START] percent. Now, [END]." |
+| 5 | 0:22–0:28 | Gray crowd figures shuffle from left to right side | `NEW INFO → NEW PRICE` | "Prices move when traders react to new information." |
+| 6 | 0:28–0:33 | Scale icon (like Ref B's end) tips | Headline: `OVERREACTION OR **RIGHT CALL**?` | "Did the market overreact?" |
+| 7 | 0:33–0:36 | End card | Compliance line | — |
 
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | Chart spike + glitch | "This market just moved [XX] points." |
-| 2 | 0:02–0:06 | AI newsroom B-roll, whip-pans | VO: "Here's what happened." |
-| 3 | 0:06–0:12 | Neutral recap visual (abstract, no fake footage of real people) | VO: one-sentence factual summary of `[NEWS EVENT]` |
-| 4 | 0:12–0:17 | Chart redraws slowly; before/after labels | VO: "Before: [START %]. After: [END %]." |
-| 5 | 0:17–0:22 | AI shot: trader silhouette in front of screens | VO: "Prices move when traders react to new information." |
-| 6 | 0:22–0:26 | Question card | "Did the market overreact?" |
-| 7 | 0:26–0:29 | End card + disclaimer | Standard compliance text |
-
-**AI footage notes:** Do **not** generate realistic footage of real politicians, celebrities or real news scenes. Use abstract or symbolic visuals (podiums with no faces, generic crowds, weather maps). This keeps the video factual and avoids deepfake or impersonation issues.
+**Rule:** The news is shown only as an icon plus a short pill tag. Never use a fake headline graphic or a depiction of a real person.
 
 ---
 
-## Mock-Up 3: "Explain It Like I'm Five: How Event Contracts Work"
+## Mock-Up 3: "How Event Contracts Actually Work"
+**Accent:** gold. **Length:** 45–55 s.
 
-**Concept:** An evergreen explainer. It defines what a Kalshi market is in 30 seconds using a simple AI-animated metaphor (a coin-sized token that is worth $1 if "Yes" happens and $0 if not).
+**Concept:** An evergreen explainer told like Ref A: one figure, one coin, numbers stacking up step by step.
 
-**Hook:** Caption: **"How do you trade on whether it rains tomorrow?"** over an AI shot of rain hitting a window.
+**Hook:** Headline `YOU CAN TRADE ON **TOMORROW'S WEATHER**`, with a thought bubble containing a rain-cloud icon above the hero figure.
 
-**On-screen visuals and text:**
-- A stylized glowing token that splits into a green "Yes" half and a red "No" half.
-- A price tag on the token: `[XX¢]`, which turns into "≈ [XX]% implied."
-- A simple three-step graphic: **Pick a question → Choose Yes or No → Contract settles at $1 or $0.**
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:04 | Figure + rain-cloud thought bubble | Headline above | "You can trade on whether it rains tomorrow." |
+| 2 | 0:04–0:10 | Outline card slides in: `QUESTION: WILL IT RAIN IN [CITY] ON [DATE]?` | `STEP 1` pill | "Every market is a yes-or-no question." |
+| 3 | 0:10–0:17 | Coin drops into the figure's spotlight; price tag counts up to `[XX]¢` | `PRICE` / `[XX]¢` | "A Yes contract might cost [XX] cents." |
+| 4 | 0:17–0:25 | Ground line splits into two paths: left glows `$1` (gold), right dims to `$0` (gray) | `IF YES → $1` / `IF NO → $0` | "If it happens, it settles at a dollar. If not, zero." |
+| 5 | 0:25–0:32 | Equation builds | `[XX]¢ ≈ [XX]% IMPLIED` | "That's why the price works like the crowd's odds." |
+| 6 | 0:32–0:40 | Small caps "THE PART MOST PEOPLE MISS"; the coin cracks; the word `RISK` appears in red | `YOU CAN LOSE WHAT YOU PUT IN` | "And if you're wrong, you lose what you paid." |
+| 7 | 0:40–0:46 | Pull back to figure alone | `QUESTION → PRICE → $1 OR $0` | "Question. Price. One dollar or zero. That's it." |
+| 8 | 0:46–0:49 | End card | Compliance line | — |
 
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | Rain on window | "How do you trade on whether it rains tomorrow?" |
-| 2 | 0:02–0:07 | Token materializes, splits Yes/No | VO: "Each market is a yes-or-no question." |
-| 3 | 0:07–0:12 | Price tag animates `[XX¢]` | VO: "A contract might cost [XX] cents…" |
-| 4 | 0:12–0:17 | Token turns into "$1" or "$0" | VO: "…and settles at one dollar if it happens, zero if it doesn't." |
-| 5 | 0:17–0:22 | `[XX¢] ≈ [XX]%` conversion | VO: "So the price works like the crowd's estimate of the odds." |
-| 6 | 0:22–0:26 | Risk callout card (red outline) | Caption: "You can lose what you put in." |
-| 7 | 0:26–0:30 | End card + disclaimer | Standard compliance text |
-
-**AI footage notes:** The token is best built as a motion-graphics or 3D render rather than raw AI video, for consistency. AI footage is used only for the rain/window opener and the background plates. Keep the grain overlay on the token shots so they match.
-
-**Compliance note:** The risk callout (scene 6) is mandatory in this one because it is educational and the most likely to be watched by newcomers.
+**Note:** Scene 6 is mandatory. It is the explainer most likely to reach complete beginners.
 
 ---
 
-## Mock-Up 4: "Weird Markets You Didn't Know Existed"
+## Mock-Up 4: "3 Markets People Are Trading Right Now"
+**Accent:** red. **Length:** 40–50 s.
 
-**Concept:** A curiosity listicle with 3 quick-fire markets in 30 seconds, each with its own AI visual world. This is the highest-retention format because each item resets attention.
+**Concept:** A curiosity list told like Ref C's numbered keys/stairs. A staircase of 3 blocks fills in one by one, and each block opens into its own icon scene.
 
-**Hook:** Caption: **"3 things people are trading on right now 👀"**
+**Hook:** Headline `**3** THINGS PEOPLE ARE BETTING PRICES ON` (number in red) with three outline keys floating, as in Ref C's opening.
 
-**On-screen visuals and text:**
-- A numbered counter in the top-left safe area: `1/3`, `2/3`, `3/3`.
-- For each item: an AI scene + `[MARKET NAME]` + `[XX%]` (with an `ILLUSTRATIVE` tag).
-- Examples of market categories to fill in: weather (temperature records), economics (an interest-rate decision), culture (an awards-show winner), science/space (a launch date). Confirm each market exists and is open before production.
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:04 | Three keys float; one flashes red | Headline above | "Three things people are trading on right now." |
+| 2 | 0:04–0:14 | Block `1` rises; camera pushes into it → thermometer icon | `[MARKET NAME 1]` / `[XX%]` | Short, factual line on market 1. |
+| 3 | 0:14–0:24 | Block `2` rises → rocket-on-pad outline icon | `[MARKET NAME 2]` / `[XX%]` | Line on market 2. |
+| 4 | 0:24–0:34 | Block `3` rises **red** → trophy outline icon | `[MARKET NAME 3]` / `[XX%]` | Line on market 3. |
+| 5 | 0:34–0:39 | Full staircase visible, hero figure climbs to the top | `WHICH ONE **SURPRISED** YOU?` | "Which one surprised you?" |
+| 6 | 0:39–0:42 | End card | Compliance line, `ILLUSTRATIVE` on all three | — |
 
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | Fast montage of all 3 worlds (0.5 s each) | "3 things people are trading on right now" |
-| 2 | 0:02–0:10 | Item 1: AI heatwave cityscape | "[MARKET NAME 1]: [XX%]" |
-| 3 | 0:10–0:18 | Item 2: AI rocket on a launch pad at dusk | "[MARKET NAME 2]: [XX%]" |
-| 4 | 0:18–0:26 | Item 3: AI red carpet, no recognizable faces | "[MARKET NAME 3]: [XX%]" |
-| 5 | 0:26–0:28 | Question card | "Which one surprised you?" |
-| 6 | 0:28–0:31 | End card + disclaimer | Standard compliance text |
-
-**AI footage notes:** Each item gets its own color temperature *inside* the shared grade (warm for heat, blue-violet for space, gold for awards) so the three worlds read as distinct while the grain, type and data cards stay identical.
+**Note:** Confirm all three markets exist and are open before you produce the video.
 
 ---
 
-## Mock-Up 5: "Crowd vs. Experts"
+## Mock-Up 5: "Crowd VS Experts"
+**Accent:** gold. **Length:** 40–50 s.
 
-**Concept:** A comparison format. It puts a market's implied probability next to a cited outside forecast (a published poll, a weather service, an economists' survey) and asks why they differ. It doesn't claim either one is right.
+**Concept:** A versus format straight from Ref C's "DREAMERS VS ACHIEVERS" and Ref B's balance scale. A cited outside forecast is weighed against the market price.
 
-**Hook:** Split-screen. Caption: **"The experts say [XX%]. The market says [YY%]."**
+**Hook:** Headline `THE EXPERTS VS **THE CROWD**`. Two data blocks: `FORECAST [XX%]` (white) and `MARKET [YY%]` (gold).
 
-**On-screen visuals and text:**
-- Vertical split: left = "Forecast" panel (cool blue-gray), right = "Market" panel (green accent).
-- Source tag under the forecast figure: `Source: [SOURCE NAME], [DATE]`.
-- A gap meter between the two numbers: `Gap: [ZZ] pts`.
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:04 | Two data blocks count up side by side | `FORECAST` / `MARKET` | "The experts say [XX]. The market says [YY]." |
+| 2 | 0:04–0:12 | Left: one figure with a clipboard outline. Right: a cluster of gray figures that brighten | Pills `EXPERT`, `TRADERS` | "Two ways of estimating the same thing." |
+| 3 | 0:12–0:19 | Left number settles; small source tag | `SOURCE: [SOURCE], [DATE]` | "[SOURCE] puts it at [XX] percent." |
+| 4 | 0:19–0:26 | Right number settles | `PRICE AS OF [DATE]` | "Traders are pricing it near [YY]." |
+| 5 | 0:26–0:34 | Balance scale appears between them and tips toward the larger number | `GAP: [ZZ] PTS` | "Why the gap? Different info, different timing, different incentives." |
+| 6 | 0:34–0:39 | Scale freezes level | `WHO DO YOU **TRUST** MORE?` | "Who do you trust more?" |
+| 7 | 0:39–0:42 | End card | Compliance line | — |
 
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | Split-screen slam | "The experts say [XX%]. The market says [YY%]." |
-| 2 | 0:02–0:07 | AI: analyst desk with charts (left), trading floor glow (right) | VO: "Two very different ways of estimating the same thing." |
-| 3 | 0:07–0:13 | Forecast number count-up + source tag | VO: "[SOURCE NAME] puts it at [XX] percent." |
-| 4 | 0:13–0:18 | Market number count-up + timestamp | VO: "Traders on Kalshi are pricing it around [YY]." |
-| 5 | 0:18–0:24 | Gap meter animates | VO: "Why the gap? Different information, different incentives, different timing." |
-| 6 | 0:24–0:27 | Question card | "Who do you trust more?" |
-| 7 | 0:27–0:30 | End card + disclaimer | Standard compliance text |
-
-**Compliance note:** Every outside figure needs a real, cited, dated source. Never invent an expert number. If no source is available, drop the concept for that event.
+**Rule:** Every forecast figure must come from a real, dated source. If there isn't one, skip that event.
 
 ---
 
-## Mock-Up 6: "Countdown To Resolution"
+## Mock-Up 6: "Countdown To Resolution" (Two-Part)
+**Accent:** red. **Length:** 35 s + 25 s.
 
-**Concept:** A suspense format tied to an event with a fixed date. It tracks a market's price over the days before resolution, then a follow-up video shows how it settled. This builds a two-part series that brings viewers back.
+**Concept:** It borrows Ref B's "DAY 1 → DAY 179 → DAY 399" counter and growing-roots build. The price history grows like the roots, and Part 2 reveals how it settled.
 
-**Hook:** Countdown clock. Caption: **"[X] days until we find out."**
+**Hook:** Top-left `DAYS LEFT [X]`, top-right `PRICE [XX%]`, sprout on the ground line.
 
-**On-screen visuals and text:**
-- Digital countdown `[DD]:[HH]:[MM]` in tabular figures, top-center.
-- A price history sparkline from market open to now, with dots for key dates.
-- Part 2: a "RESOLVED: YES / NO" stamp with a zoom-punch and a final sub-bass drop.
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:04 | Day counter ticks down | `DAYS LEFT [X]` | "[X] days until we find out." |
+| 2 | 0:04–0:12 | A line chart grows along the ground line like Ref B's roots, branching at key dates | `[MARKET NAME]` | "This market opened around [START %]." |
+| 3 | 0:12–0:20 | Dots pop on 2–3 key moments with pill tags | `[KEY DATE]` tags | "It's moved on [one or two factual events]." |
+| 4 | 0:20–0:27 | Chart reaches the hero figure; price glows red | `NOW [XX%]` / `PRICE AS OF [DATE]` | "Today it sits near [XX]. That's a price, not a guarantee." |
+| 5 | 0:27–0:32 | Calendar outline (Ref C "DEADLINE") with the date circled | `RESOLVES [DATE]` | "Follow to see how it settles." |
+| 6 | 0:32–0:35 | End card | Compliance line | — |
 
-**Scene-by-scene flow (Part 1):**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | Countdown ticking | "[X] days until we find out." |
-| 2 | 0:02–0:08 | AI shots of the event setting building tension (dusk → night time-lapse look) | VO: "[MARKET NAME] resolves on [DATE]." |
-| 3 | 0:08–0:15 | Sparkline draws; dots pop on key moments | VO: "It opened around [XX%]. Now it's near [YY%]." |
-| 4 | 0:15–0:20 | Hold on current price | VO: "That's the current price, not a guarantee." |
-| 5 | 0:20–0:24 | Question card | "Follow to see how it settles." |
-| 6 | 0:24–0:27 | End card + disclaimer | Standard compliance text |
-
-**Part 2 (after resolution):** Reuse scenes 1–3 at double speed (0:00–0:05), then the "RESOLVED" stamp. Then: "The market was at [YY%] the day before. Here's what happened." End with the same disclaimer. Report the result neutrally, whichever side won.
+**Part 2:** Quick replay of the chart (0:00–0:05) → a big stamp `RESOLVED: YES` or `RESOLVED: NO` on the calendar → "The day before, it was at [XX%]. Here's what happened." Report it neutrally, then the end card.
 
 ---
 
-## Mock-Up 7: "Market Mood Board" (Weekly Recap)
+## Mock-Up 7: "Market Moves This Week" (Weekly Recap)
+**Accent:** gold. **Length:** 40–50 s.
 
-**Concept:** A weekly 35–40 s roundup of the biggest price moves across categories, presented as a fast "mood board" of AI scenes. It anchors the posting schedule (e.g. every Sunday) and works across all accounts.
+**Concept:** A weekly roundup laid out like Ref A's bar-chart build. Four bars rise from the ground line, each a market, with height showing the size of the move.
 
-**Hook:** Caption: **"This week's biggest odds shifts in 30 seconds."**
+**Hook:** `THIS WEEK'S` label → big `[XX] PTS` (the largest move) counts up. Headline `BIGGEST **ODDS SHIFTS**`.
 
-**On-screen visuals and text:**
-- A grid intro: 4 AI tiles (2×2) that each expand to full screen in turn.
-- Each tile carries an arrow: green ▲ `+[XX] pts` or red ▼ `−[XX] pts`.
-- A persistent week label: `Week of [DATE]`.
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:04 | Largest move counts up | `WEEK OF [DATE]` | "The biggest odds shifts this week." |
+| 2 | 0:04–0:12 | Bar 1 rises with ▲ | `[MARKET 1] ▲ [XX] PTS` | One-line context. |
+| 3 | 0:12–0:20 | Bar 2 rises with ▼ (grayed) | `[MARKET 2] ▼ [XX] PTS` | One-line context. |
+| 4 | 0:20–0:28 | Bar 3 rises with ▲ | `[MARKET 3] ▲ [XX] PTS` | One-line context. |
+| 5 | 0:28–0:36 | Bar 4, tallest, glows full gold; hero figure stands beside it | `[MARKET 4] ▲ [XX] PTS` | "And the biggest mover…" |
+| 6 | 0:36–0:41 | Camera pulls back over all four bars | `WHICH MOVE **MADE SENSE**?` | "Which one made sense to you?" |
+| 7 | 0:41–0:44 | End card | Compliance line | — |
 
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:03 | 2×2 grid, all tiles moving | "This week's biggest odds shifts in 30 seconds." |
-| 2 | 0:03–0:10 | Tile 1 expands | "[MARKET 1]: ▲ [XX] pts" + one-line context |
-| 3 | 0:10–0:17 | Tile 2 expands | "[MARKET 2]: ▼ [XX] pts" |
-| 4 | 0:17–0:24 | Tile 3 expands | "[MARKET 3]: ▲ [XX] pts" |
-| 5 | 0:24–0:31 | Tile 4 expands | "[MARKET 4]: ▼ [XX] pts" |
-| 6 | 0:31–0:34 | Grid recollapses | "Which move made sense to you?" |
-| 7 | 0:34–0:38 | End card + disclaimer | Standard compliance text |
-
-**AI footage notes:** Build a reusable library of about 20 category plates (economy, weather, sports venue, space, entertainment, tech) so the recap can be assembled in under an hour each week. Regenerate a few each month so the look doesn't get stale.
+**Production:** The bar template stays fixed, so each week only the labels and numbers change. It can be done in under an hour.
 
 ---
 
-## Mock-Up 8: "POV: You Check The Odds Before…"
+## Mock-Up 8: "What You See vs What The Market Sees"
+**Accent:** white with a red highlight (Ref B's grayscale plus Ref C's red). **Length:** 40–50 s.
 
-**Concept:** A lifestyle/relatable format. A first-person AI scene of an everyday moment (planning a beach day, watching a game, waiting on a jobs report) cuts to the related market. It is lighter and more social, and good for the Instagram and Facebook versions.
+**Concept:** A reflective, Ref B-style piece. The figure walks past everyday things (coffee, phone, the weather, a game on TV), and each one reveals that a market exists on it. Ref B's "YOU SEE MONEY EVERYWHERE" becomes "THERE'S A MARKET ON EVERYTHING."
 
-**Hook:** Caption: **"POV: you check the odds before planning the weekend"** over a first-person AI shot of a phone weather app (generic UI, no real brand).
+**Hook:** Headline `YOU SEE **HEADLINES**` (red), small label `WHAT OTHERS SEE`.
 
-**On-screen visuals and text:**
-- First-person AI footage (hands, phone, surroundings).
-- A phone-screen mock-up showing a **generic** market card styled in your palette: `[MARKET NAME] · Yes [XX¢]`. Do not recreate Kalshi's actual app UI unless you are an approved partner.
-- A reaction caption: "hm. [XX%]."
-
-**Scene-by-scene flow:**
-| # | Time | Visual | Text / VO |
-|---|------|--------|-----------|
-| 1 | 0:00–0:02 | POV phone in hand, sunny window | "POV: you check the odds before planning the weekend" |
-| 2 | 0:02–0:06 | Zoom into phone; generic market card | "[MARKET NAME]: [XX%]" |
-| 3 | 0:06–0:10 | Cut: POV looking out at clouds rolling in | Caption: "hm." |
-| 4 | 0:10–0:15 | Montage: umbrella, backup plans, indoor scene | VO (casual): "The market's just a crowd's read, but it's a fun one to watch." |
-| 5 | 0:15–0:18 | Question card | "Would you check the odds first?" |
-| 6 | 0:18–0:21 | End card + disclaimer | Standard compliance text |
-
-**AI footage notes:** POV hands are where AI generation most often breaks (extra fingers). Generate 3–4 takes per shot and pick the cleanest, or keep hands partly out of frame.
+| # | Time | Stage action | Text | VO |
+|---|------|-------------|------|----|
+| 1 | 0:00–0:04 | Figure under spotlight; outline icons (cloud, TV, calendar, chart) line the ground | Headline above | "You see headlines." |
+| 2 | 0:04–0:14 | Camera pans; each icon gets a small circle with `[XX%]` popping above it | Labels `WEATHER`, `SPORTS`, `ECONOMY`, `CULTURE` | "Somewhere, people are putting a price on each one." |
+| 3 | 0:14–0:22 | Gray figures walk past the icons without looking | `WHAT OTHERS WALK PAST` | "Most people never look." |
+| 4 | 0:22–0:30 | Hero figure stops at one icon; it expands into a market card | `[MARKET NAME]` / `[XX%]` | "This one's at [XX] percent right now." |
+| 5 | 0:30–0:38 | The word `ODDS` and the word `CERTAINTY` side by side; `CERTAINTY` gets struck through in red | `ODDS ≠ CERTAINTY` | "A price tells you what people think. Not what will happen." |
+| 6 | 0:38–0:42 | Pull back to lone figure | `WHAT WOULD **YOU** PRICE IT AT?` | "What would you price it at?" |
+| 7 | 0:42–0:45 | End card | Compliance line | — |
 
 ---
 
 ## Production Checklist (every video)
+1. Pull the real figures from the market page and screenshot them with a timestamp.
+2. Replace every `[PLACEHOLDER]`, then search the project for `[` before export.
+3. Check that an `ILLUSTRATIVE` or `PRICE AS OF` tag sits under every number.
+4. Check that the end-card disclaimer is on screen ≥2 s and readable on a phone.
+5. Add `#ad` if sponsored or using a referral link.
+6. Make sure no real people, fake headlines or unapproved logos appear.
+7. Check for banned words ("guaranteed," "free money," "lock," "will make you rich").
+8. Check that only one accent color is used per video.
 
-1. Pull live figures from the market page and **screenshot them with a timestamp** for your records.
-2. Replace every `[PLACEHOLDER]`. Search the project for `[` before export.
-3. Confirm the market is real, open, and named accurately.
-4. Check that the `ILLUSTRATIVE` or `PRICE AS OF` tag appears next to every number.
-5. Check that the end-card disclaimer is on screen for at least 2 s and is readable on a phone.
-6. Add the `#ad` / paid-partnership disclosure if any compensation or referral link is involved.
-7. Check that the AI footage contains no real people's likenesses, no fake news footage, and no real logos except where you have permission.
-8. Do a final read-through for banned words ("guaranteed," "free money," "lock," etc.).
-
-## Using the set across 10 accounts
-
-Give each account a **different primary format and category** instead of posting the same video everywhere. That avoids duplicate-content flags and lets you test which format performs. Example split:
-
-| Account | Primary format | Category focus |
+## Account Plan (10 accounts)
+| Account | Main format | Accent |
 |---|---|---|
-| 1 | Mock-Up 1: What Are The Odds? | General / mixed |
-| 2 | Mock-Up 2: The Odds Just Moved | Economics |
-| 3 | Mock-Up 3: Explainers | Education |
-| 4 | Mock-Up 4: Weird Markets | Culture / curiosities |
-| 5 | Mock-Up 5: Crowd vs. Experts | Weather / science |
-| 6 | Mock-Up 6: Countdown | Sports / scheduled events |
-| 7 | Mock-Up 7: Weekly Recap | Mixed |
-| 8 | Mock-Up 8: POV | Lifestyle |
-| 9 | Mock-Up 1 variant | Tech / space |
-| 10 | Mock-Up 2 variant | Entertainment |
+| 1 | Mock-Up 1: What's The Chance? (mixed topics) | Gold |
+| 2 | Mock-Up 2: The Odds Just Moved (economy) | Red |
+| 3 | Mock-Up 3: How It Works (education) | Gold |
+| 4 | Mock-Up 4: 3 Markets (curiosities) | Red |
+| 5 | Mock-Up 5: Crowd VS Experts (weather/science) | Gold |
+| 6 | Mock-Up 6: Countdown (sports/scheduled events) | Red |
+| 7 | Mock-Up 7: Weekly Recap | Gold |
+| 8 | Mock-Up 8: What You See (reflective) | White/red |
+| 9 | Mock-Up 1 variant (tech/space) | Red |
+| 10 | Mock-Up 2 variant (culture/entertainment) | Gold |
 
----
-
-### Next step for the style reference
-Upload the MP4s into a session (or connect the computer that has the folder) and re-check each ⚑ rule. The most likely corrections are the caption font and position, the accent colors, and the cut speed. Fixing those in Section 0 carries through all eight mock-ups.
+Giving each account its own format, topic and accent color keeps them from looking like duplicates.
