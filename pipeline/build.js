@@ -108,8 +108,8 @@ function check(script) {
     if (voice) ff.push('-i', voice);
     if (track) ff.push('-stream_loop', '-1', '-i', track);
     const vf = '[0:v]format=yuv420p[v]';
-    if (voice && track) ff.push('-filter_complex', `${vf};[2:a]volume=${cfg.musicVolume}[m];[1:a]apad[vo];[vo][m]amix=inputs=2:duration=first:dropout_transition=0[a]`, '-map', '[v]', '-map', '[a]');
-    else if (voice) ff.push('-filter_complex', `${vf};[1:a]apad[a]`, '-map', '[v]', '-map', '[a]');
+    if (voice && track) ff.push('-filter_complex', `${vf};[2:a]volume=${cfg.musicVolume}[m];[1:a]loudnorm=I=-16:TP=-1.5,apad[vo];[vo][m]amix=inputs=2:duration=first:dropout_transition=0[a]`, '-map', '[v]', '-map', '[a]');
+    else if (voice) ff.push('-filter_complex', `${vf};[1:a]loudnorm=I=-16:TP=-1.5,apad[a]`, '-map', '[v]', '-map', '[a]');
     else if (track) ff.push('-filter_complex', `${vf};[1:a]volume=${cfg.musicVolume}[a]`, '-map', '[v]', '-map', '[a]');
     else ff.push('-filter_complex', vf, '-map', '[v]');
     ff.push('-t', (fno / FPS).toFixed(3), '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-b:a', '160k', '-movflags', '+faststart', outMp4);

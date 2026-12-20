@@ -9,17 +9,17 @@
     "NOT FINANCIAL ADVICE · TRADING INVOLVES RISK OF LOSS"
   ],
   "elevenlabs": {
-    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
+    "voiceId": "EXAVITQu4vr4xnSDxMaL",
     "modelId": "eleven_multilingual_v2",
-    "stability": 0.5,
+    "stability": 0.25,
     "similarityBoost": 0.8,
-    "style": 0.35,
-    "speed": 1.1
+    "style": 0.8,
+    "speed": 1.0
   },
   "musicVolume": 0.12,
   "tighten": {
-    "sentenceGap": 0.12,
-    "commaGap": 0.07,
-    "wordGap": 0.04
+    "sentenceGap": 0.24,
+    "commaGap": 0.12,
+    "wordGap": 0.06
   }
 }
