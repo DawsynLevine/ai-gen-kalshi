@@ -11,6 +11,7 @@ const { chromium } = require('playwright');
 const S = require('./lib/style');
 const M = require('./lib/motion');
 const T = require('./lib/tts');
+const K = require('./lib/keys');   // 16:9 "keys" style (script: "style": "keys")
 
 const ROOT = __dirname;
 const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'config.json'), 'utf8'));
@@ -32,7 +33,7 @@ function check(script) {
   const vo = script.scenes.map(s => s.vo).join(' ');
   if (/\[[^\]]+\]/.test(vo)) problems.push('voiceover still has [PLACEHOLDER] text: ' + vo.match(/\[[^\]]+\]/g).join(', '));
   if (!script.scenes.some(s => (s.visual || []).some(v => v.type === 'endcard'))) problems.push('no endcard scene (disclaimer)');
-  if (!script.scenes.some(s => s.ad)) problems.push('no AD-tagged promo scenes');
+  if (script.style !== 'keys' && !script.scenes.some(s => s.ad)) problems.push('no AD-tagged promo scenes');
   return problems;
 }
 
@@ -50,6 +51,8 @@ function check(script) {
 
     const dateDir = path.basename(path.dirname(path.resolve(file)));
     const outDir = path.join(ROOT, 'out', dateDir); fs.mkdirSync(outDir, { recursive: true });
+    const keys = script.style === 'keys';
+    await page.setViewportSize(keys ? { width: K.W, height: K.H } : { width: S.W, height: S.H });
     const work = path.join(ROOT, '.work', slug); fs.rmSync(work, { recursive: true, force: true }); fs.mkdirSync(work, { recursive: true });
     const t0 = Date.now();
 
@@ -82,9 +85,10 @@ function check(script) {
       const caps = [];
       for (let c = 0; c < sw.length; c += CHUNK) caps.push({ words: sw.slice(c, c + CHUNK).map(w => S.esc(w.toUpperCase())), times: sw.slice(c, c + CHUNK).map((_, k) => rel(c + k)) });
       const dur = s.end - s.start;
-      const els = M.build(s.sc.visual || [], cfg, rel);
       const html = path.join(work, 'scene.html');
-      fs.writeFileSync(html, M.scenePage(els, caps, { dur, flash: s.sc.flash, ad: s.sc.ad }));
+      if (keys) fs.writeFileSync(html, K.scenePage(K.build(s.sc.visual || [], cfg, rel),
+        { dur, floor: s.sc.floor !== false, cam: (s.sc.cam || []).map(c => ({ t: c.w != null ? rel(c.w) : c.at, x: c.x })) }));
+      else fs.writeFileSync(html, M.scenePage(M.build(s.sc.visual || [], cfg, rel), caps, { dur, flash: s.sc.flash, ad: s.sc.ad }));
       await page.goto('file://' + html);
       await page.evaluate(() => document.fonts.ready);
       await page.evaluate(() => init());

@@ -1,0 +1,106 @@
+{
+  "title": "5 steps: trade $25, get a $50 bonus",
+  "style": "keys",
+  "postCaption": "5 steps. One code: CHRISTMAS 🎄",
+  "facts": [
+    { "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)", "source": "", "verified": false },
+    { "claim": "Kalshi is a prediction market regulated by the CFTC", "source": "", "verified": false },
+    { "claim": "Kalshi asks for a promo code at sign-up", "source": "", "verified": false },
+    { "claim": "Kalshi's social tab shows top traders and lets you follow them", "source": "", "verified": false }
+  ],
+  "scenes": [
+    { "vo": "Trade twenty-five dollars, get a fifty-dollar bonus. These five steps show you how.",
+      "visual": [
+        { "type": "headline", "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*", "w": 0, "outW": 6 },
+        { "type": "figure", "x": 960, "w": 0, "poses": [ { "pose": "up", "w": 7 } ] },
+        { "type": "keys", "n": 5, "x": 960, "y": 520, "r": 420, "w": 8 },
+        { "type": "headline", "text": "THESE *5 STEPS*", "w": 8 }
+      ] },
+    { "vo": "Most people have opinions about everything. Sports, the weather, the economy. But very few ever put them to the test.",
+      "cam": [ { "w": 11, "x": 700 } ],
+      "visual": [
+        { "type": "pill", "text": "MOST PEOPLE HAVE OPINIONS", "color": "white", "x": 560, "y": 110, "w": 0 },
+        { "type": "figure", "x": 260, "scale": 0.85, "gray": true, "w": 0 },
+        { "type": "figure", "x": 560, "scale": 0.85, "gray": true, "w": 1 },
+        { "type": "figure", "x": 860, "scale": 0.85, "gray": true, "w": 2 },
+        { "type": "cloud", "x": 300, "y": 470, "icon": "ball", "w": 6 },
+        { "type": "cloud", "x": 600, "y": 470, "icon": "cloud", "w": 8 },
+        { "type": "cloud", "x": 900, "y": 470, "icon": "chart", "w": 10 },
+        { "type": "pill", "text": "VERY FEW PUT THEM TO THE TEST", "x": 1660, "y": 110, "w": 12 },
+        { "type": "figure", "x": 1640, "w": 11, "poses": [ { "pose": "point", "w": 15 } ] },
+        { "type": "block", "x": 1800, "size": 250, "w": 19 }
+      ] },
+    { "vo": "Here's how to start, step by step.",
+      "visual": [
+        { "type": "small", "text": "THE CODE {CODE} PLAN", "y": 72, "w": 0 },
+        { "type": "headline", "text": "5 SIMPLE *STEPS*", "y": 140, "w": 0 },
+        { "type": "figure", "x": 400, "scale": 0.6, "gray": true, "tag": "TALKER", "w": 0 },
+        { "type": "stairs", "n": 5, "x": 600, "w": 1 },
+        { "type": "figure", "x": 1273, "scale": 0.5, "lift": 470, "tag": "TRADER", "pose": "up", "w": 4 }
+      ] },
+    { "vo": "Step one. Download Kalshi.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 1, "of": 5, "title": "DOWNLOAD *KALSHI*", "w": 0 } ] },
+    { "vo": "It's a prediction market, regulated by the CFTC, where you trade yes or no on real events.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "A *REGULATED* EXCHANGE", "w": 0 },
+        { "type": "card", "title": "WHAT IS KALSHI?", "y": 590, "lw": 330, "rows": [
+          { "label": "TYPE:", "value": "PREDICTION MARKET", "w": 2 },
+          { "label": "REGULATOR:", "value": "CFTC", "red": true, "w": 7 },
+          { "label": "YOU TRADE:", "value": "YES / NO", "w": 11 } ], "w": 0 }
+      ] },
+    { "vo": "Step two. Enter the code.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 2, "of": 5, "title": "ENTER THE *CODE*", "w": 0 } ] },
+    { "vo": "When you sign up, Kalshi asks for a promo code. Type in Christmas.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "PROMO CODE = *{CODE}*", "w": 8 },
+        { "type": "code", "y": 600, "w": 0, "typeW": 10 }
+      ] },
+    { "vo": "Step three. Trade twenty-five dollars.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 3, "of": 5, "title": "TRADE *{TRADE}*", "w": 0 } ] },
+    { "vo": "Trade at least twenty-five dollars, and you get a fifty-dollar bonus. Terms apply.",
+      "visual": [
+        { "type": "headline", "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*", "w": 0 },
+        { "type": "bars", "x": 960, "join": "→", "w": 0, "bars": [
+          { "value": "{TRADE}", "label": "YOU TRADE", "h": 220, "w": 3 },
+          { "value": "{BONUS}", "label": "BONUS", "h": 440, "red": true, "w": 9 } ] },
+        { "type": "small", "text": "TERMS APPLY · NEW USERS ONLY", "y": 205, "w": 11 }
+      ] },
+    { "vo": "Step four. Pick what you know.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 4, "of": 5, "title": "PICK WHAT *YOU KNOW*", "w": 0 } ] },
+    { "vo": "Sports, weather, the economy. Every market is a yes or a no, and the price shows what the crowd thinks.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "TRADE WHAT *YOU KNOW*", "w": 0 },
+        { "type": "markets", "y": 560, "w": 0, "items": [
+          { "icon": "ball", "q": "WILL [TEAM] WIN [GAME]?", "bar": 64, "w": 0 },
+          { "icon": "snow", "q": "SNOW IN [CITY] ON [DATE]?", "bar": 38, "w": 1 },
+          { "icon": "chart", "q": "RATE CUT IN [MONTH]?", "bar": 55, "w": 3 } ] }
+      ] },
+    { "vo": "And in the social tab, you can see what top traders are doing, and follow them.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "THE *SOCIAL* TAB", "w": 0 },
+        { "type": "card", "title": "TOP TRADERS", "y": 540, "lw": 360, "gap": 28, "vsize": 38, "rows": [
+          { "label": "[TRADER 1]", "value": "FOLLOW +", "red": true, "w": 14 },
+          { "label": "[TRADER 2]", "value": "FOLLOW +", "red": true, "w": 15 },
+          { "label": "[TRADER 3]", "value": "FOLLOW +", "red": true, "w": 15 } ], "w": 3 },
+        { "type": "pill", "text": "PAST RESULTS ≠ FUTURE RESULTS", "color": "white", "y": 940, "size": 28, "w": 13 }
+      ] },
+    { "vo": "Step five. Know your limit.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 5, "of": 5, "title": "KNOW YOUR *LIMIT*", "w": 0 } ] },
+    { "vo": "Only trade what you can afford to lose. Read each market's rules, and never chase a loss.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "ONLY TRADE WHAT YOU *CAN AFFORD TO LOSE*", "size": 56, "w": 0 },
+        { "type": "card", "title": "MY RULES", "y": 600, "lw": 520, "rows": [
+          { "label": "SET A BUDGET", "check": true, "w": 5 },
+          { "label": "READ THE RULES", "check": true, "w": 8 },
+          { "label": "NEVER CHASE A LOSS", "check": true, "w": 13 } ], "w": 0 }
+      ] },
+    { "vo": "Download. Code. Trade. Pick. Limit. That's the whole plan.",
+      "visual": [
+        { "type": "headline", "text": "5 STEPS. *ONE CODE.*", "w": 5 },
+        { "type": "timeline", "labels": ["DOWNLOAD", "CODE", "TRADE", "PICK", "LIMIT"], "at_w": [0, 1, 2, 3, 4], "w": 0 },
+        { "type": "figure", "x": 260, "scale": 0.55, "w": 0, "moves": [ { "x": 610, "w": 1 }, { "x": 960, "w": 2 }, { "x": 1310, "w": 3 }, { "x": 1660, "w": 4 } ], "poses": [ { "pose": "up", "w": 5 } ] }
+      ] },
+    { "vo": "Remember. Code Christmas. Link in bio, before the offer ends.", "floor": false,
+      "visual": [ { "type": "endcard", "w": 0 } ] }
+  ]
+}
