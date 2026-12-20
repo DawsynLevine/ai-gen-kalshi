@@ -1,5 +1,7 @@
 # Social Manager (backend)
 
+> Most people should use the desktop app in [`desktop/`](desktop/README.md), which starts this backend for you. This page is for running the backend on its own.
+
 Posts the pipeline's finished videos to **groups** of accounts. Each group holds one TikTok, one Instagram and one Facebook account, and each group gets its own video. Everything goes through each platform's official API and OAuth login. Passwords are never stored.
 
 ```
@@ -22,7 +24,7 @@ pipeline/out/<date>/*.mp4 + .txt ──import──▶ media
    - **Instagram**: a Meta app with *Instagram API with Instagram Login*, scopes `instagram_business_basic` and `instagram_business_content_publish`. Each account must be a **Business or Creator** account.
    - **Facebook**: a Meta app with Facebook Login for Business, scopes `pages_show_list`, `pages_read_engagement` and `pages_manage_posts`. It posts to **Pages**, not personal profiles.
    - TikTok and Meta usually require an `https` redirect URL. For local testing, put a tunnel's https address in `PUBLIC_URL`.
-4. `npm run dev` (or `npm run build && npm start`). The server listens on 127.0.0.1 only.
+4. `npm run dev` (or `npm run build && npm start`). The server listens on 127.0.0.1 only. Set `UI_DIR` to a built UI folder (`desktop/dist`) to serve the app's screens at `/`.
 
 ## Data
 
@@ -66,5 +68,4 @@ Every `/api` route needs `Authorization: Bearer <ADMIN_API_TOKEN>`.
 
 - **The adapters have not been run against the live APIs.** They follow the platforms' current docs, but they are covered only by tests with fake platforms. Test each one with a single test account before connecting all 30.
 - TikTok's audit asks the posting UI to show the creator's name and allowed privacy options, and to get explicit consent before each post. The UI needs to do this.
-- No UI yet: the desktop app from your mockup calls this API.
 - Single process and single machine. Swap SQLite for Postgres and the queue for BullMQ/Redis only if it ever needs to run on several servers.

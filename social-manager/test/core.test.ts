@@ -120,3 +120,9 @@ test('pipeline import takes captions from .txt and never takes UNVERIFIED files'
   assert.deepEqual(r.skipped.map((x) => x.file).sort(), ['UNVERIFIED-bad.mp4', 'nocaption.mp4']);
   await assert.rejects(importPipelineDay(s.db, s.cfg.pipelineOutDir, '../etc'), /date must/);
 });
+
+test('a TikTok token with no expiry is not refreshed', async () => {
+  const { tiktokAdapter } = await import('../src/platforms/tiktok.js');
+  const { config } = await import('../src/config.js');
+  assert.equal(await tiktokAdapter(config).refreshIfNeeded({ accessToken: 'a', expiresAt: null }, 0), null);
+});

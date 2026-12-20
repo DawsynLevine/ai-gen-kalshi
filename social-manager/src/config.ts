@@ -12,6 +12,8 @@ export const config = {
   publicUrl: env('PUBLIC_URL', `http://localhost:${port}`).replace(/\/$/, ''),
   dataDir: path.resolve(env('DATA_DIR', './data')),
   pipelineOutDir: path.resolve(env('PIPELINE_OUT_DIR', '../pipeline/out')),
+  /** Built desktop UI to serve at /, so the UI and API share one origin. */
+  uiDir: env('UI_DIR') ? path.resolve(env('UI_DIR')) : null,
   encryptionKey: env('TOKEN_ENCRYPTION_KEY'),
   adminApiToken: env('ADMIN_API_TOKEN'),
   tiktok: {

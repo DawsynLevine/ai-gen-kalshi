@@ -1,4 +1,6 @@
 import { randomBytes, timingSafeEqual } from 'node:crypto';
+import { readFile } from 'node:fs/promises';
+import path from 'node:path';
 import type { Readable } from 'node:stream';
 import Fastify, { type FastifyInstance, type FastifyReply } from 'fastify';
 import { z, ZodError } from 'zod';
@@ -37,7 +39,15 @@ function page(reply: FastifyReply, title: string, text: string) {
 }
 
 export function buildServer({ db, adapters, accounts, events, cfg }: AppDeps): FastifyInstance {
-  const app = Fastify({ logger: { level: process.env.LOG_LEVEL ?? 'info', redact: ['req.headers.authorization'] } });
+  const app = Fastify({
+    logger: {
+      level: process.env.LOG_LEVEL ?? 'info',
+      // The live-status stream carries the admin token in its URL; keep it out of the logs.
+      serializers: {
+        req: (req) => ({ method: req.method, url: String(req.url).replace(/token=[^&]*/g, 'token=[redacted]') }),
+      },
+    },
+  });
 
   // Video uploads arrive as a raw stream; media.ts enforces the size limit.
   app.addContentTypeParser(['application/octet-stream', 'video/mp4', 'video/quicktime'], (_req, payload, done) => done(null, payload));
@@ -189,6 +199,27 @@ export function buildServer({ db, adapters, accounts, events, cfg }: AppDeps): F
     const ping = setInterval(() => reply.raw.write(': ping\n\n'), 25_000);
     events.on('event', send);
     req.raw.on('close', () => { clearInterval(ping); events.off('event', send); });
+  });
+
+  // ---- Desktop UI ------------------------------------------------------------------
+  const types: Record<string, string> = {
+    '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css',
+    '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json',
+  };
+  app.setNotFoundHandler(async (req, reply) => {
+    const urlPath = decodeURIComponent(req.url.split('?')[0] ?? '/');
+    if (!cfg.uiDir || req.method !== 'GET' || urlPath.startsWith('/api/') || urlPath.startsWith('/auth/')) {
+      return reply.status(404).send({ error: 'not found' });
+    }
+    const root = cfg.uiDir;
+    let file = path.join(root, path.normalize(urlPath));
+    if (!file.startsWith(root + path.sep) || !path.extname(file)) file = path.join(root, 'index.html');
+    try {
+      const body = await readFile(file);
+      return reply.type(types[path.extname(file)] ?? 'application/octet-stream').send(body);
+    } catch {
+      return reply.status(404).send({ error: 'not found' });
+    }
   });
 
   return app;

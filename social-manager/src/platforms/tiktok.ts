@@ -73,7 +73,7 @@ export function tiktokAdapter(cfg: Config): PlatformAdapter {
 
     async refreshIfNeeded(tokens, now) {
       // Access tokens last 24 hours; refresh when under 1 hour remains.
-      if (tokens.expiresAt && tokens.expiresAt - now > 60 * 60 * 1000) return null;
+      if (tokens.expiresAt == null || tokens.expiresAt - now > 60 * 60 * 1000) return null;
       if (!tokens.refreshToken) throw new ApiError('tiktok: no refresh token; reconnect the account', 401, null, true);
       const tok = await requestJson(`${API}/oauth/token/`, {
         method: 'POST',
