@@ -1,0 +1,335 @@
+{
+  "title": "Everyone thinks they're above average",
+  "style": "keys",
+  "angle": "Overconfidence: most people rate themselves above average. Rules: write it down, compare to the market, test it small.",
+  "postCaption": "93% of drivers think they're above average. Are you? Code CHRISTMAS 🎄",
+  "facts": [
+    {
+      "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)",
+      "source": "",
+      "verified": false
+    },
+    {
+      "claim": "Svenson (1981): about 93% of a US student sample rated their driving skill above the median",
+      "source": "",
+      "verified": false
+    },
+    {
+      "claim": "'Overconfidence bias' is an established psychology term",
+      "source": "",
+      "verified": false
+    }
+  ],
+  "scenes": [
+    {
+      "vo": "Almost everyone thinks they're above average.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "EVERYONE'S *ABOVE AVERAGE*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 560,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "up",
+              "w": "above"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "up",
+              "w": "above"
+            }
+          ]
+        },
+        {
+          "type": "figure",
+          "x": 1360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "up",
+              "w": "average."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "In one famous study, ninety-three percent of American drivers rated their skill above the middle. That's not possible.",
+      "visual": [
+        {
+          "type": "small",
+          "text": "OVERCONFIDENCE BIAS",
+          "y": 80,
+          "w": 0
+        },
+        {
+          "type": "headline",
+          "text": "*93%* SAID ABOVE AVERAGE",
+          "y": 150,
+          "w": "ninety-three"
+        },
+        {
+          "type": "bars",
+          "x": 960,
+          "join": "vs",
+          "w": 0,
+          "bars": [
+            {
+              "value": "93%",
+              "label": "THINK THEY'RE ABOVE",
+              "h": 430,
+              "red": true,
+              "w": "ninety-three"
+            },
+            {
+              "value": "50%",
+              "label": "CAN ACTUALLY BE",
+              "h": 230,
+              "w": "possible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Most people trust their gut, and the smart ones test it.",
+      "cam": [
+        {
+          "w": "smart",
+          "x": 700
+        }
+      ],
+      "visual": [
+        {
+          "type": "pill",
+          "text": "MOST PEOPLE TRUST THEIR GUT",
+          "color": "white",
+          "x": 560,
+          "y": 110,
+          "w": "most"
+        },
+        {
+          "type": "figure",
+          "x": 360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 760,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "pill",
+          "text": "THE SMART ONES TEST IT",
+          "x": 1660,
+          "y": 110,
+          "w": "smart"
+        },
+        {
+          "type": "figure",
+          "x": 1640,
+          "w": "smart",
+          "poses": [
+            {
+              "pose": "point",
+              "w": "test"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 1800,
+          "size": 250,
+          "w": "it."
+        }
+      ]
+    },
+    {
+      "vo": "Rule one. Write your prediction down.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 1,
+          "of": 3,
+          "title": "WRITE IT *DOWN*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "A prediction in your head can't be wrong. One on paper can.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "IN YOUR HEAD, YOU'RE *NEVER WRONG*",
+          "w": 0
+        },
+        {
+          "type": "card",
+          "title": "MY PREDICTION",
+          "y": 600,
+          "lw": 330,
+          "rows": [
+            {
+              "label": "EVENT:",
+              "value": "[EVENT]",
+              "w": "prediction"
+            },
+            {
+              "label": "MY CALL:",
+              "value": "YES",
+              "red": true,
+              "w": "head"
+            },
+            {
+              "label": "ON PAPER:",
+              "value": "✓",
+              "w": "paper"
+            }
+          ],
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Rule two. Compare it to the market.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 2,
+          "of": 3,
+          "title": "COMPARE THE *PRICE*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "If you feel ninety percent sure and the market says forty, one of you is overconfident.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "ONE OF YOU IS *OVERCONFIDENT*",
+          "w": "one"
+        },
+        {
+          "type": "bars",
+          "x": 960,
+          "join": "vs",
+          "w": 0,
+          "bars": [
+            {
+              "value": "90%",
+              "label": "YOUR GUT",
+              "h": 420,
+              "red": true,
+              "w": "ninety"
+            },
+            {
+              "value": "40%",
+              "label": "THE MARKET",
+              "h": 190,
+              "w": "forty,"
+            }
+          ]
+        },
+        {
+          "type": "small",
+          "text": "ILLUSTRATIVE",
+          "y": 210,
+          "w": "forty,"
+        }
+      ]
+    },
+    {
+      "vo": "Rule three. Test it small, with the bonus.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 3,
+          "of": 3,
+          "title": "TEST IT *SMALL*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Sign up on Kalshi with code Christmas. Trade twenty-five dollars, and you get a fifty-dollar bonus. Terms apply.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*",
+          "w": "trade"
+        },
+        {
+          "type": "code",
+          "y": 560,
+          "w": 0,
+          "typeW": "christmas."
+        },
+        {
+          "type": "small",
+          "text": "NEW USERS · TERMS APPLY",
+          "y": 860,
+          "w": "terms"
+        }
+      ]
+    },
+    {
+      "vo": "Confidence is free. Being right is earned.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "CONFIDENCE IS FREE. *BEING RIGHT IS EARNED.*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "up",
+              "w": "earned."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Remember. Code Christmas. Link in bio.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "endcard",
+          "w": 0
+        }
+      ]
+    }
+  ]
+}

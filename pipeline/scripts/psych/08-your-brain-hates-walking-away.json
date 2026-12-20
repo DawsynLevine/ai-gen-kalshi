@@ -1,0 +1,308 @@
+{
+  "title": "Your brain hates walking away",
+  "style": "keys",
+  "angle": "Sunk cost fallacy: we stay because we already paid. Rules: decide your exit, never double down, use the bonus.",
+  "postCaption": "Ever sat through a bad movie because you paid for the ticket? Code CHRISTMAS 🎄",
+  "facts": [
+    {
+      "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)",
+      "source": "",
+      "verified": false
+    },
+    {
+      "claim": "'Sunk cost fallacy' is an established term for continuing because of what's already been spent",
+      "source": "",
+      "verified": false
+    }
+  ],
+  "scenes": [
+    {
+      "vo": "Your brain hates walking away from something it already paid for.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "YOUR BRAIN *HATES WALKING AWAY*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 700,
+          "w": 0,
+          "moves": [
+            {
+              "x": 1000,
+              "w": "walking"
+            }
+          ],
+          "poses": [
+            {
+              "pose": "hips",
+              "w": "paid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "It's called the sunk cost fallacy. You sit through a bad movie because you already bought the ticket.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "small",
+          "text": "THE SUNK COST FALLACY",
+          "y": 80,
+          "w": 0
+        },
+        {
+          "type": "headline",
+          "text": "BAD MOVIE. *STILL WATCHING.*",
+          "y": 150,
+          "w": "bad"
+        },
+        {
+          "type": "card",
+          "title": "MOVIE NIGHT",
+          "y": 600,
+          "lw": 380,
+          "rows": [
+            {
+              "label": "TICKET:",
+              "value": "PAID",
+              "w": "bought"
+            },
+            {
+              "label": "ENJOYING IT:",
+              "value": "NO",
+              "red": true,
+              "w": "bad"
+            },
+            {
+              "label": "STILL WATCHING:",
+              "value": "YES",
+              "w": "ticket."
+            }
+          ],
+          "w": "sit"
+        }
+      ]
+    },
+    {
+      "vo": "Most people double down. The smart ones decide their exit first.",
+      "cam": [
+        {
+          "w": "smart",
+          "x": 700
+        }
+      ],
+      "visual": [
+        {
+          "type": "pill",
+          "text": "MOST PEOPLE DOUBLE DOWN",
+          "color": "white",
+          "x": 560,
+          "y": 110,
+          "w": "most"
+        },
+        {
+          "type": "figure",
+          "x": 360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 760,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "pill",
+          "text": "THE SMART ONES PLAN THE EXIT",
+          "x": 1660,
+          "y": 110,
+          "w": "smart"
+        },
+        {
+          "type": "figure",
+          "x": 1640,
+          "w": "smart",
+          "poses": [
+            {
+              "pose": "point",
+              "w": "exit"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 1800,
+          "size": 250,
+          "w": "first."
+        }
+      ]
+    },
+    {
+      "vo": "Rule one. Decide your exit before you enter.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 1,
+          "of": 3,
+          "title": "DECIDE YOUR *EXIT*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Write down when you'll stop, before the first trade, while your head is clear.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "*BEFORE* THE FIRST TRADE",
+          "w": "before"
+        },
+        {
+          "type": "card",
+          "title": "MY EXIT PLAN",
+          "y": 600,
+          "lw": 360,
+          "rows": [
+            {
+              "label": "MAX I'LL SPEND:",
+              "value": "YOUR NUMBER",
+              "red": true,
+              "w": "stop,"
+            },
+            {
+              "label": "I STOP WHEN:",
+              "value": "IT'S GONE",
+              "w": "head"
+            }
+          ],
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Rule two. Never double down to win it back.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 2,
+          "of": 3,
+          "title": "NO *DOUBLING DOWN*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Money you already lost is gone. Chasing it only adds to the pile.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "CHASING *ADDS TO THE PILE*",
+          "w": "chasing"
+        },
+        {
+          "type": "bars",
+          "x": 960,
+          "join": "→",
+          "w": 0,
+          "bars": [
+            {
+              "value": "−{TRADE}",
+              "label": "WHAT YOU LOST",
+              "h": 200,
+              "w": "lost"
+            },
+            {
+              "value": "−$50",
+              "label": "AFTER CHASING",
+              "h": 420,
+              "red": true,
+              "w": "adds"
+            }
+          ]
+        },
+        {
+          "type": "small",
+          "text": "ILLUSTRATIVE",
+          "y": 215,
+          "w": "adds"
+        }
+      ]
+    },
+    {
+      "vo": "Rule three. Use the bonus.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 3,
+          "of": 3,
+          "title": "USE THE *BONUS*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Sign up on Kalshi with code Christmas. Trade twenty-five dollars, and you get a fifty-dollar bonus. Terms apply.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*",
+          "w": "trade"
+        },
+        {
+          "type": "code",
+          "y": 560,
+          "w": 0,
+          "typeW": "christmas."
+        },
+        {
+          "type": "small",
+          "text": "NEW USERS · TERMS APPLY",
+          "y": 860,
+          "w": "terms"
+        }
+      ]
+    },
+    {
+      "vo": "Knowing when to walk away is the real skill.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "WALKING AWAY *IS THE SKILL.*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "w": 0,
+          "moves": [
+            {
+              "x": 2200,
+              "w": "walk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Remember. Code Christmas. Link in bio.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "endcard",
+          "w": 0
+        }
+      ]
+    }
+  ]
+}

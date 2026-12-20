@@ -1,0 +1,325 @@
+{
+  "title": "Your brain sees patterns that aren't there",
+  "style": "keys",
+  "angle": "Gambler's fallacy: after five heads, tails feels 'due' but the odds have no memory. Rules: odds have no memory, never chase, use the bonus.",
+  "postCaption": "Five heads in a row. Is tails due? Your brain says yes. Code CHRISTMAS 🎄",
+  "facts": [
+    {
+      "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)",
+      "source": "",
+      "verified": false
+    },
+    {
+      "claim": "The gambler's fallacy: believing a random outcome is 'due' after a streak; each fair coin flip stays 50/50",
+      "source": "",
+      "verified": false
+    }
+  ],
+  "scenes": [
+    {
+      "vo": "Flip a coin five times. Heads, heads, heads, heads, heads.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "FLIP A COIN *5 TIMES*",
+          "w": 0
+        },
+        {
+          "type": "timeline",
+          "labels": [
+            "HEADS",
+            "HEADS",
+            "HEADS",
+            "HEADS",
+            "HEADS"
+          ],
+          "at_w": [
+            "heads,",
+            "heads,@2",
+            "heads,@3",
+            "heads,@4",
+            "heads@5"
+          ],
+          "w": "heads,"
+        },
+        {
+          "type": "figure",
+          "x": 260,
+          "scale": 0.55,
+          "w": 0,
+          "moves": [
+            {
+              "x": 610,
+              "w": "heads,@2"
+            },
+            {
+              "x": 960,
+              "w": "heads,@3"
+            },
+            {
+              "x": 1310,
+              "w": "heads,@4"
+            },
+            {
+              "x": 1660,
+              "w": "heads@5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Your brain screams that tails is due. It isn't. The next flip is still fifty-fifty.",
+      "visual": [
+        {
+          "type": "small",
+          "text": "THE GAMBLER'S FALLACY",
+          "y": 80,
+          "w": 0
+        },
+        {
+          "type": "headline",
+          "text": "STILL *50/50*",
+          "y": 150,
+          "w": "still"
+        },
+        {
+          "type": "bars",
+          "x": 960,
+          "join": "vs",
+          "w": "next",
+          "bars": [
+            {
+              "value": "50%",
+              "label": "HEADS",
+              "h": 300,
+              "w": "next"
+            },
+            {
+              "value": "50%",
+              "label": "TAILS",
+              "h": 300,
+              "red": true,
+              "w": "flip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Most people chase streaks. The smart ones read the odds.",
+      "cam": [
+        {
+          "w": "smart",
+          "x": 700
+        }
+      ],
+      "visual": [
+        {
+          "type": "pill",
+          "text": "MOST PEOPLE CHASE STREAKS",
+          "color": "white",
+          "x": 560,
+          "y": 110,
+          "w": "most"
+        },
+        {
+          "type": "figure",
+          "x": 360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 760,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "pill",
+          "text": "THE SMART ONES READ THE ODDS",
+          "x": 1660,
+          "y": 110,
+          "w": "smart"
+        },
+        {
+          "type": "figure",
+          "x": 1640,
+          "w": "smart",
+          "poses": [
+            {
+              "pose": "point",
+              "w": "read"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 1800,
+          "size": 250,
+          "w": "odds."
+        }
+      ]
+    },
+    {
+      "vo": "Rule one. Odds have no memory.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 1,
+          "of": 3,
+          "title": "ODDS HAVE *NO MEMORY*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "What happened last time doesn't change the next result. Every market is its own question.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "EVERY MARKET IS *ITS OWN QUESTION*",
+          "w": "every"
+        },
+        {
+          "type": "markets",
+          "y": 580,
+          "w": 0,
+          "items": [
+            {
+              "icon": "ball",
+              "q": "WILL [TEAM] WIN [GAME]?",
+              "bar": 64,
+              "w": 0
+            },
+            {
+              "icon": "chart",
+              "q": "RATE CUT IN [MONTH]?",
+              "bar": 55,
+              "w": "next"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Rule two. Never chase a streak, or a loss.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 2,
+          "of": 3,
+          "title": "NEVER *CHASE*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Set your budget before you start, and walk away when it's spent.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "SET IT. *WALK AWAY.*",
+          "w": 0
+        },
+        {
+          "type": "card",
+          "title": "MY RULES",
+          "y": 600,
+          "lw": 600,
+          "rows": [
+            {
+              "label": "SET A BUDGET",
+              "check": true,
+              "w": "budget"
+            },
+            {
+              "label": "DECIDE BEFORE I START",
+              "check": true,
+              "w": "start,"
+            },
+            {
+              "label": "WALK AWAY WHEN IT'S SPENT",
+              "check": true,
+              "w": "walk"
+            }
+          ],
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Rule three. Start with the bonus.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 3,
+          "of": 3,
+          "title": "USE THE *BONUS*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "New users who sign up on Kalshi with code Christmas and trade twenty-five dollars get a fifty-dollar bonus. Terms apply.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*",
+          "w": "trade"
+        },
+        {
+          "type": "code",
+          "y": 560,
+          "w": 0,
+          "typeW": "christmas"
+        },
+        {
+          "type": "small",
+          "text": "NEW USERS · TERMS APPLY",
+          "y": 860,
+          "w": "terms"
+        }
+      ]
+    },
+    {
+      "vo": "Patterns are tempting. Rules are smarter.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "PATTERNS TEMPT. *RULES WIN.*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "up",
+              "w": "smarter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Remember. Code Christmas. Link in bio.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "endcard",
+          "w": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "title": "Your brain only hears what it believes",
+  "style": "keys",
+  "angle": "Confirmation bias: we notice facts that agree and skip the rest. Rules: argue the other side, let the price talk, use the bonus.",
+  "postCaption": "Your brain is ignoring half the facts right now. Code CHRISTMAS 🎄",
+  "facts": [
+    {
+      "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)",
+      "source": "",
+      "verified": false
+    },
+    {
+      "claim": "'Confirmation bias' is an established term for favoring information that confirms what you already believe",
+      "source": "",
+      "verified": false
+    }
+  ],
+  "scenes": [
+    {
+      "vo": "Your brain only hears what it already believes.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "YOUR BRAIN *ONLY HEARS YES*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 900,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "hips",
+              "w": "believes."
+            }
+          ]
+        },
+        {
+          "type": "cloud",
+          "x": 1080,
+          "y": 470,
+          "text": "I'M RIGHT",
+          "size": 30,
+          "w": "hears"
+        }
+      ]
+    },
+    {
+      "vo": "It's called confirmation bias. You notice every fact that agrees with you, and skip every one that doesn't.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "small",
+          "text": "CONFIRMATION BIAS",
+          "y": 80,
+          "w": 0
+        },
+        {
+          "type": "headline",
+          "text": "SEE WHAT AGREES. *SKIP THE REST.*",
+          "y": 150,
+          "w": "notice"
+        },
+        {
+          "type": "card",
+          "title": "WHAT YOU NOTICE",
+          "y": 600,
+          "lw": 420,
+          "rows": [
+            {
+              "label": "FACTS THAT AGREE:",
+              "value": "SEEN",
+              "w": "agrees"
+            },
+            {
+              "label": "FACTS THAT DON'T:",
+              "value": "SKIPPED",
+              "red": true,
+              "w": "skip"
+            }
+          ],
+          "w": "notice"
+        }
+      ]
+    },
+    {
+      "vo": "Most people look for proof. The smart ones look for the other side.",
+      "cam": [
+        {
+          "w": "smart",
+          "x": 700
+        }
+      ],
+      "visual": [
+        {
+          "type": "pill",
+          "text": "MOST PEOPLE LOOK FOR PROOF",
+          "color": "white",
+          "x": 560,
+          "y": 110,
+          "w": "most"
+        },
+        {
+          "type": "figure",
+          "x": 360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 760,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "pill",
+          "text": "THE SMART ONES CHECK THE OTHER SIDE",
+          "x": 1660,
+          "y": 110,
+          "w": "smart"
+        },
+        {
+          "type": "figure",
+          "x": 1640,
+          "w": "smart",
+          "poses": [
+            {
+              "pose": "point",
+              "w": "other"
+            }
+          ]
+        },
+        {
+          "type": "block",
+          "x": 1800,
+          "size": 250,
+          "w": "side."
+        }
+      ]
+    },
+    {
+      "vo": "Rule one. Argue the other side.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 1,
+          "of": 3,
+          "title": "ARGUE THE *OTHER SIDE*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Before you pick yes, say the best reason for no, out loud.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "THE BEST REASON *FOR NO*",
+          "w": "best"
+        },
+        {
+          "type": "figure",
+          "x": 700,
+          "w": 0
+        },
+        {
+          "type": "cloud",
+          "x": 880,
+          "y": 470,
+          "text": "YES",
+          "size": 40,
+          "w": "yes,"
+        },
+        {
+          "type": "figure",
+          "x": 1260,
+          "gray": true,
+          "w": "say",
+          "poses": [
+            {
+              "pose": "point",
+              "w": "no,"
+            }
+          ]
+        },
+        {
+          "type": "cloud",
+          "x": 1440,
+          "y": 470,
+          "text": "*NO*",
+          "size": 40,
+          "w": "no,"
+        }
+      ]
+    },
+    {
+      "vo": "Rule two. Let the price talk.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 2,
+          "of": 3,
+          "title": "LET THE *PRICE* TALK",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "A market price comes from people on both sides, not just the ones who agree with you.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "BOTH SIDES. *ONE PRICE.*",
+          "w": "both"
+        },
+        {
+          "type": "markets",
+          "y": 580,
+          "w": 0,
+          "items": [
+            {
+              "icon": "ball",
+              "q": "WILL [TEAM] WIN [GAME]?",
+              "bar": 64,
+              "w": 0
+            },
+            {
+              "icon": "chart",
+              "q": "RATE CUT IN [MONTH]?",
+              "bar": 55,
+              "w": "both"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Rule three. Use the bonus.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "chapter",
+          "n": 3,
+          "of": 3,
+          "title": "USE THE *BONUS*",
+          "w": 0
+        }
+      ]
+    },
+    {
+      "vo": "Sign up on Kalshi with code Christmas, trade twenty-five dollars, and get a fifty-dollar bonus. Terms apply.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*",
+          "w": "trade"
+        },
+        {
+          "type": "code",
+          "y": 560,
+          "w": 0,
+          "typeW": "christmas,"
+        },
+        {
+          "type": "small",
+          "text": "NEW USERS · TERMS APPLY",
+          "y": 860,
+          "w": "terms"
+        }
+      ]
+    },
+    {
+      "vo": "Look for the other side. That's where you learn.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "LOOK FOR *THE OTHER SIDE.*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "w": 0,
+          "poses": [
+            {
+              "pose": "up",
+              "w": "learn."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Remember. Code Christmas. Link in bio.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "endcard",
+          "w": 0
+        }
+      ]
+    }
+  ]
+}
