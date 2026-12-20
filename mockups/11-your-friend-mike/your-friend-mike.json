@@ -1,0 +1,39 @@
+{
+  "title": "Everyone has a friend like Mike",
+  "postCaption": "Send this to your Mike 😭",
+  "facts": [
+    { "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)", "source": "", "verified": false }
+  ],
+  "scenes": [
+    { "vo": "Everyone has a friend like Mike.",
+      "visual": [ { "type": "figure", "move": "walkin", "tag": "MIKE", "w": 0 } ] },
+    { "vo": "Mike is sure about everything.",
+      "visual": [ { "type": "say", "text": "TRUST ME.", "w": 2 }, { "type": "figure", "tag": "MIKE", "move": "pulse", "w": 0 } ] },
+    { "vo": "Last Christmas, Mike said it would snow. A hundred percent.",
+      "visual": [ { "type": "icon", "icon": "snow", "size": 220, "w": 3 }, { "type": "say", "text": "100% SNOW.", "w": 7 }, { "type": "figure", "tag": "MIKE", "w": 0 } ] },
+    { "vo": "It was sixty degrees.", "flash": true,
+      "visual": [ { "type": "big", "count": { "to": 60, "suffix": "°" }, "size": 200, "w": 3 }, { "type": "stamp", "text": "WRONG", "w": 3 }, { "type": "figure", "tag": "MIKE", "move": "shrink", "w": 3 } ] },
+    { "vo": "Mike said his team was winning it all. Called it a lock.",
+      "visual": [ { "type": "icon", "icon": "trophy", "size": 220, "w": 6 }, { "type": "say", "text": "LOCK. 🔒", "w": 10 }, { "type": "figure", "tag": "MIKE", "move": "jump", "w": 0 } ] },
+    { "vo": "They didn't make the playoffs.", "flash": true,
+      "visual": [ { "type": "icon", "icon": "trophy", "size": 220, "anim": "fadein", "at": 0 }, { "type": "stamp", "text": "WRONG", "w": 2 }, { "type": "figure", "tag": "MIKE", "move": "fall", "w": 3 } ] },
+    { "vo": "Mike has been wrong about forty-one things this year.",
+      "visual": [ { "type": "label", "text": "MIKE · THIS YEAR", "w": 0 }, { "type": "big", "count": { "to": 41 }, "size": 220, "w": 6 }, { "type": "sub", "text": "THINGS HE WAS WRONG ABOUT", "w": 8 }, { "type": "figure", "tag": "MIKE", "w": 0 } ] },
+    { "vo": "And you know what it cost him? Nothing.",
+      "visual": [ { "type": "label", "text": "COST TO MIKE", "w": 0 }, { "type": "big", "text": "$0", "size": 220, "w": 6 }, { "type": "figure", "tag": "MIKE", "move": "float", "w": 0 } ] },
+    { "vo": "Because talking is free.",
+      "visual": [ { "type": "say", "text": "BLAH BLAH BLAH", "size": 38, "w": 0 }, { "type": "crowd", "w": 2 }, { "type": "figure", "tag": "MIKE", "w": 0 } ] },
+    { "vo": "But there's an app where being sure actually means something.", "ad": true,
+      "visual": [ { "type": "phone", "w": 2 } ] },
+    { "vo": "It's called Kalshi. You trade yes or no on real events. Sports. Weather. The economy.", "ad": true,
+      "visual": [ { "type": "box", "text": "KALSHI", "w": 2 }, { "type": "big", "text": "YES / NO", "size": 110, "w": 4 }, { "type": "icons", "items": [ { "icon": "ball", "label": "SPORTS" }, { "icon": "cloud", "label": "WEATHER" }, { "icon": "chart", "label": "ECONOMY" } ], "w": 11 } ] },
+    { "vo": "And right now, if you sign up with the code {CODE}…", "ad": true,
+      "visual": [ { "type": "label", "text": "PROMO CODE", "w": 0 }, { "type": "code", "w": 8 }, { "type": "figure", "move": "walkin", "w": 0 } ] },
+    { "vo": "…and trade twenty-five dollars, you get a {BONUS_SPOKEN}-dollar bonus.", "ad": true, "flash": true,
+      "visual": [ { "type": "bonus", "w": 7 }, { "type": "trade", "w": 1 }, { "type": "figure", "move": "jump", "arms": "up", "w": 7 } ] },
+    { "vo": "Terms apply, and yes, you can lose money. Mike definitely would.", "ad": true,
+      "visual": [ { "type": "label", "text": "TERMS APPLY", "w": 0 }, { "type": "sub", "text": "TRADING INVOLVES RISK OF LOSS", "w": 4 }, { "type": "figure", "tag": "MIKE", "gray": true, "move": "shrink", "w": 9 } ] },
+    { "vo": "Link in bio. And send this to your Mike.", "ad": true,
+      "visual": [ { "type": "endcard", "w": 0 } ] }
+  ]
+}

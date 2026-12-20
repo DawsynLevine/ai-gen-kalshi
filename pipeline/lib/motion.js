@@ -7,7 +7,7 @@ const { W, H, C, esc, GLOW } = S;
 const DEFAULT_ANIM = {
   label: 'rise', big: 'rise', sub: 'rise', icon: 'pop', icons: 'pop', box: 'pop', stamp: 'slam',
   chart: 'draw', bars: 'grow', phone: 'rise', code: 'pop', bonus: 'pop', trade: 'rise', versus: 'rise',
-  figure: 'fadein', giants: 'fadein', crowd: 'fadein', endcard: 'rise',
+  figure: 'fadein', say: 'pop', giants: 'fadein', crowd: 'fadein', endcard: 'rise',
 };
 
 function countHtml(it, y) {
@@ -44,6 +44,11 @@ function build(items, cfg, cueTime) {
       case 'giants': html = [170, 910].map(x => S.figure(x, { gray: true, scale: 2.1, opacity: .55 })).join(''); break;
       case 'crowd': html = [200, 540, 880].map(x => S.figure(x, { gray: true, scale: .8, opacity: .6 })).join(''); break;
       case 'endcard': html = S.endCard(cfg); break;
+      case 'say': {
+        const fx = it.x || 540, by = it.y || 780;
+        html = `<div style="position:absolute;left:${fx}px;top:${by}px;transform:translateX(-50%);white-space:nowrap;background:#fff;color:#000;border-radius:28px;padding:18px 34px;font:800 ${it.size || 44}px Mono;box-shadow:0 0 34px rgba(255,255,255,.55)">${esc(it.text)}<div style="position:absolute;left:50%;bottom:-18px;margin-left:-14px;border:14px solid transparent;border-top-color:#fff;border-bottom:0"></div></div>`;
+        break;
+      }
       default: throw new Error('Unknown visual type: ' + it.type);
     }
     const anim = it.move || it.anim || (it.count ? 'count' : DEFAULT_ANIM[it.type]);
