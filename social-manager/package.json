@@ -1,0 +1,26 @@
+{
+  "name": "social-manager",
+  "private": true,
+  "type": "module",
+  "description": "Backend for posting pipeline videos to groups of TikTok, Instagram and Facebook accounts through their official APIs.",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "LOG_LEVEL=silent node --disable-warning=ExperimentalWarning --import tsx --test test/*.test.ts",
+    "gen-key": "node -e \"console.log(require('crypto').randomBytes(32).toString('base64'))\""
+  },
+  "dependencies": {
+    "fastify": "^5.12.10",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
