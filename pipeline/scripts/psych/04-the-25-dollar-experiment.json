@@ -21,8 +21,8 @@
       "visual": [
         { "type": "headline", "text": "SMALL *EXPERIMENTS*", "w": "small" },
         { "type": "bars", "x": 960, "join": "vs", "w": 0, "bars": [
-          { "value": "PLAN", "label": "ENDLESS PLANNING", "h": 120, "w": "plan" },
-          { "value": "TEST", "label": "SMALL EXPERIMENTS", "h": 420, "red": true, "w": "experiments." } ] }
+          { "value": "PLAN", "label": "ENDLESS PLANNING", "h": 120, "w": "learn" },
+          { "value": "TEST", "label": "SMALL EXPERIMENTS", "h": 420, "red": true, "w": "small" } ] }
       ] },
     { "vo": "So here's a twenty-five dollar experiment.", "floor": false,
       "visual": [ { "type": "chapter", "n": 25, "of": 1, "title": "THE *{TRADE}* EXPERIMENT", "w": 0 } ] },

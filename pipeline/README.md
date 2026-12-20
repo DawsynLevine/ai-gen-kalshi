@@ -1,12 +1,14 @@
 # Kalshi daily video pipeline
 
-Turns a story script (JSON) into a finished, postable 9:16 MP4 in the IMG_1478 style: monochrome documentary look, AI voiceover, word-by-word karaoke captions, AD tag, CHRISTMAS end card, plus a ready-to-paste post caption. About 20 seconds per video.
+Turns a script (JSON) into a finished, postable MP4 with AI voiceover, animation, AD tag, CHRISTMAS end card and a ready-to-paste post caption. Two styles: `"style": "keys"` (16:9 red, the default for new work) and the 9:16 monochrome style. About 1–2 minutes per video.
+
+Full guide for Claude sessions: `.claude/skills/kalshi-promo-videos/SKILL.md`.
 
 ## One-time setup
 1. **ElevenLabs key:** in the Claude app, open this session's cloud environment menu (title bar) → **ai-gen-kalshi** → **Edit** → **Network secrets**. Add one for host `api.elevenlabs.io`, header `xi-api-key`, with your key as the value. Then start a **new session** in the ai-gen-kalshi environment, because new sessions pick it up.
 2. **Voice:** set `elevenlabs.voiceId` in `config.json` to the voice you want (copy the ID from your ElevenLabs Voices page). The default is a stock voice.
 3. **Promo terms:** check `bonus`, `bonusSpoken` and the `disclaimer` lines in `config.json` against Kalshi's current offer. Your brief says $50; your example video says $55.
-4. **Music (optional):** drop royalty-free tracks you have rights to into `music/`. A random one is mixed in quietly under the voice.
+4. **Music:** none by default (TikTok sounds are added in the app). Tracks you put in `music/` get mixed in quietly.
 
 ## Daily use
 ```
@@ -26,7 +28,7 @@ A script is **skipped** unless:
 - it has AD-tagged promo scenes and an `endcard` scene (disclaimer).
 
 ## Voice
-Default: **George** (warm British storyteller). Samples of four voices are in `mockups/voice-samples/`. Change `elevenlabs.voiceId` in `config.json`, or set `"voice": {"voiceId": "..."}` in one script to override it for that video.
+Default: **Sarah**, dramatic and slower (picked by the user). Samples are in `mockups/voice-samples/`. Change `elevenlabs.voiceId` in `config.json`, or set `"voice": {"voiceId": "..."}` in one script to override it for that video.
 Voices are cached in `.cache/tts/`, so re-rendering after visual edits costs no credits. Only changing the words or voice settings does.
 
 ## Motion
