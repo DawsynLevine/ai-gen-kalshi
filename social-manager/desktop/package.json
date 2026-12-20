@@ -1,0 +1,28 @@
+{
+  "name": "social-manager-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "main": "electron/main.js",
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "description": "Desktop app for Social Manager. Starts the backend and shows the groups, uploader and activity.",
+  "scripts": {
+    "build:backend": "npm --prefix .. run build",
+    "build:ui": "vite build",
+    "build": "npm run build:backend && npm run build:ui",
+    "start": "npm run build && electron .",
+    "dev": "npm run build:backend && node scripts/dev.js",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}
