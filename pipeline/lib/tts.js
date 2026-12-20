@@ -1,11 +1,16 @@
 // ElevenLabs text-to-speech with per-character timestamps -> per-word timings.
 // The API key is injected by the environment's network proxy (a "network secret" for
 // api.elevenlabs.io), or read from ELEVENLABS_API_KEY if you run this elsewhere.
-const fs = require('fs'), path = require('path'), { execFileSync } = require('child_process');
+const fs = require('fs'), path = require('path'), crypto = require('crypto'), { execFileSync } = require('child_process');
+const CACHE = path.join(__dirname, '..', '.cache', 'tts');
+const cacheKey = (text, e) => crypto.createHash('sha1').update(JSON.stringify([text, e.voiceId, e.modelId, e.stability, e.similarityBoost, e.style])).digest('hex');
 
 function synthesize(text, cfg, workDir) {
   const e = cfg.elevenlabs;
   const body = path.join(workDir, 'tts-body.json'), resp = path.join(workDir, 'tts-resp.json');
+  fs.mkdirSync(CACHE, { recursive: true });
+  const cached = path.join(CACHE, cacheKey(text, e) + '.json');
+  if (fs.existsSync(cached)) return fromResponse(JSON.parse(fs.readFileSync(cached, 'utf8')), workDir);
   fs.writeFileSync(body, JSON.stringify({
     text, model_id: e.modelId,
     voice_settings: { stability: e.stability, similarity_boost: e.similarityBoost, style: e.style },
@@ -16,7 +21,11 @@ function synthesize(text, cfg, workDir) {
     '-H', `xi-api-key: ${key}`, '-H', 'Content-Type: application/json', '--data-binary', '@' + body]).toString().trim();
   const raw = fs.readFileSync(resp, 'utf8');
   if (code !== '200') throw new Error(`ElevenLabs returned HTTP ${code}: ${raw.slice(0, 300)}`);
-  const j = JSON.parse(raw);
+  fs.copyFileSync(resp, cached);
+  return fromResponse(JSON.parse(raw), workDir);
+}
+
+function fromResponse(j, workDir) {
   const mp3 = path.join(workDir, 'voice.mp3');
   fs.writeFileSync(mp3, Buffer.from(j.audio_base64, 'base64'));
   return { audio: mp3, words: wordsFromAlignment(j.alignment || j.normalized_alignment) };
@@ -44,4 +53,4 @@ function estimate(text) {
   });
 }
 
-module.exports = { synthesize, estimate };
+module.exports = { synthesize, estimate, cacheKey, CACHE };

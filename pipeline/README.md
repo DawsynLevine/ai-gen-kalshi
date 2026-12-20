@@ -25,6 +25,13 @@ A script is **skipped** unless:
 - the voiceover has no `[PLACEHOLDER]` text left;
 - it has AD-tagged promo scenes and an `endcard` scene (disclaimer).
 
+## Voice
+Default: **George** (warm British storyteller). Samples of four voices are in `mockups/voice-samples/`. Change `elevenlabs.voiceId` in `config.json`, or set `"voice": {"voiceId": "..."}` in one script to override it for that video.
+Voices are cached in `.cache/tts/`, so re-rendering after visual edits costs no credits. Only changing the words or voice settings does.
+
+## Motion
+Every element animates in on the word it's cued to (`"w": index` within that scene's line). Figures can `walkin`, `walkforward`, `jump`, `fall`, `shrink` and `float`; numbers `count` up; stamps slam in with a screen shake; charts draw themselves; the camera slowly pushes in. See `scripts/WRITING.md` for how to write scripts that hold attention.
+
 ## Script format
 See `scripts/examples/the-lawsuit.json`. Each scene has a `vo` line (spoken and captioned) and a `visual` list, laid out top to bottom:
 

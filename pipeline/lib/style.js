@@ -50,6 +50,8 @@ const ICONS = {
   calendar: '<rect x="18" y="26" width="88" height="80" rx="8"/><path d="M18 48H106 M40 16V34 M84 16V34"/>',
   phone: '<rect x="36" y="8" width="52" height="108" rx="10"/><path d="M54 18H70"/>',
   building: '<rect x="30" y="14" width="64" height="98"/><path d="M44 30H54M70 30H80M44 50H54M70 50H80M44 70H54M70 70H80M54 112V92H70V112"/>',
+  ball: '<circle cx="62" cy="62" r="44"/><path d="M62 40L80 53L73 74H51L44 53Z M62 18V40 M80 53L102 46 M73 74L86 96 M51 74L38 96 M44 53L22 46"/>',
+  glove: '<path d="M40 50C40 30 54 20 70 22C90 24 98 40 96 60L92 84H48L40 70Z M48 84V104H92V84 M40 60C30 58 26 70 34 78L44 80"/>',
   thermo: '<path d="M54 20A8 8 0 0 1 70 20V76A18 18 0 1 1 54 76Z"/><path d="M62 40V86"/>',
 };
 function icon(kind, x, y, s = 200, lab = '') {
@@ -57,7 +59,7 @@ function icon(kind, x, y, s = 200, lab = '') {
   return `<div style="position:absolute;left:${x - s / 2}px;top:${y}px;width:${s}px"><svg style="filter:drop-shadow(0 0 10px rgba(255,255,255,.6))" width="${s}" height="${s}" viewBox="0 0 125 125"><g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">${ICONS[kind] || ICONS.coin}</g></svg>${l}</div>`;
 }
 const stamp = (t, y) => C(y, `<span style="display:inline-block;transform:rotate(-9deg);background:#fff;color:#000;border:6px solid #000;outline:4px solid #fff;padding:10px 34px;font:800 60px Mono;letter-spacing:.06em;box-shadow:0 0 40px rgba(255,255,255,.6)">${esc(t)}</span>`);
-const box = (t, x, y, w = 260, h = 110) => `<div style="position:absolute;left:${x - w / 2}px;top:${y}px;width:${w}px;height:${h}px;border:3px solid #fff;border-radius:10px;display:flex;align-items:center;justify-content:center;font:800 32px Mono;color:#fff;box-shadow:0 0 22px rgba(255,255,255,.35)">${esc(t)}</div>`;
+const box = (t, x, y) => C(y, `<span style="display:inline-block;border:3px solid #fff;border-radius:10px;padding:26px 44px;font:800 34px Mono;color:#fff;white-space:nowrap;box-shadow:0 0 22px rgba(255,255,255,.35)">${esc(t)}</span>`);
 
 function chart(y, dir = 'up') {
   let pts = [[0, 300], [60, 270], [110, 285], [170, 235], [230, 250], [290, 190], [350, 205], [410, 140], [470, 150], [530, 80], [600, 40]];
@@ -65,7 +67,7 @@ function chart(y, dir = 'up') {
   if (dir === 'down') pts = pts.map(([x, v]) => [x, 340 - v]);
   const d = pts.map((p, i) => (i ? 'L' : 'M') + p.join(' ')).join(' ');
   return `<svg style="position:absolute;left:${(W - 640) / 2}px;top:${y}px;filter:drop-shadow(0 0 8px #fff)" width="640" height="340" viewBox="-20 0 640 340">
-   <path d="M0 330H620 M0 330V0" stroke="#555" stroke-width="2" fill="none"/><path d="${d}" stroke="#fff" stroke-width="5" fill="none" stroke-linejoin="round"/></svg>`;
+   <path d="M0 330H620 M0 330V0" stroke="#555" stroke-width="2" fill="none"/><path class="draw" pathLength="1" stroke-dasharray="1" d="${d}" stroke="#fff" stroke-width="5" fill="none" stroke-linejoin="round"/></svg>`;
 }
 function bars(y, a, b) {
   return `<div style="position:absolute;left:300px;top:${y + 260 - a.h}px;width:160px;height:${a.h}px;background:#555"></div><div style="position:absolute;left:300px;width:160px;top:${y + 275}px;text-align:center;font:700 18px Mono;letter-spacing:.2em;color:#888">${esc(a.label)}</div>
@@ -130,4 +132,4 @@ function page(body, flash) {
   </style></head><body><div class="f">${body}</div></body></html>`;
 }
 
-module.exports = { W, H, layout, caption, adTag, page, ICONS };
+module.exports = { W, H, FIG_Y, GLOW, esc, C, label, mono, sub, adTag, caption, figure, icon, stamp, box, chart, bars, phone, codeBox, trade, endCard, layout, page, ICONS };

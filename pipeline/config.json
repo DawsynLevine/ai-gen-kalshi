@@ -9,11 +9,11 @@
     "NOT FINANCIAL ADVICE · TRADING INVOLVES RISK OF LOSS"
   ],
   "elevenlabs": {
-    "voiceId": "pNInz6obpgDQGcFmaJgB",
+    "voiceId": "JBFqnCBsd6RMkjVDRZzb",
     "modelId": "eleven_multilingual_v2",
-    "stability": 0.45,
+    "stability": 0.4,
     "similarityBoost": 0.8,
-    "style": 0.15
+    "style": 0.3
   },
   "musicVolume": 0.12
 }
