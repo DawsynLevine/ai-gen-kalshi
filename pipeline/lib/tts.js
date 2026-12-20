@@ -82,7 +82,7 @@ function tighten(audio, words, workDir, p = {}) {
   const keep = []; let t = 0;
   for (const [a, b] of cuts) { if (a > t) keep.push([t, a]); t = b; }
   keep.push([t, null]);
-  const parts = keep.map(([a, b], i) => `[0:a]atrim=start=${a.toFixed(3)}${b != null ? ':end=' + b.toFixed(3) : ''},asetpts=PTS-STARTPTS,afade=t=in:d=0.008,${b != null ? `afade=t=out:st=${Math.max(0, b - a - 0.008).toFixed(3)}:d=0.008,` : ''}anull[k${i}]`);
+  const parts = keep.map(([a, b], i) => `[0:a]atrim=start=${a.toFixed(3)}${b != null ? ':end=' + b.toFixed(3) : ''},asetpts=PTS-STARTPTS,afade=t=in:d=0.025,${b != null ? `afade=t=out:st=${Math.max(0, b - a - 0.025).toFixed(3)}:d=0.025,` : ''}anull[k${i}]`);
   const filter = parts.join(';') + ';' + keep.map((_, i) => `[k${i}]`).join('') + `concat=n=${keep.length}:v=0:a=1[out]`;
   const out = path.join(workDir, 'voice-tight.wav');
   execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', audio, '-filter_complex', filter, '-map', '[out]', out]);
