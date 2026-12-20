@@ -81,7 +81,15 @@ function check(script) {
     let fno = 0;
     for (const s of scenes) {
       const sw = s.sc.vo.trim().split(/\s+/);
-      const rel = k => Math.max(0, words[s.w0 + Math.min(k, s.n - 1)].start - s.start);
+      // a cue is a word number in the scene (0 = first word) or the word itself ("test", or "the@2" for its 2nd use)
+      const norm = w => w.toLowerCase().replace(/[^a-z0-9$%']/g, '');
+      const idx = k => {
+        if (typeof k === 'number') return k;
+        const [wd, nth] = String(k).split('@'); let seen = 0;
+        for (let j = 0; j < sw.length; j++) if (norm(sw[j]) === norm(wd) && ++seen === (+nth || 1)) return j;
+        throw new Error(`${slug}: cue word "${k}" not found in: ${s.sc.vo}`);
+      };
+      const rel = k => Math.max(0, words[s.w0 + Math.min(idx(k), s.n - 1)].start - s.start);
       const caps = [];
       for (let c = 0; c < sw.length; c += CHUNK) caps.push({ words: sw.slice(c, c + CHUNK).map(w => S.esc(w.toUpperCase())), times: sw.slice(c, c + CHUNK).map((_, k) => rel(c + k)) });
       const dur = s.end - s.start;

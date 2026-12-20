@@ -1,0 +1,82 @@
+{
+  "title": "Someday is not a day",
+  "style": "keys",
+  "angle": "Intention-action gap: people mean to start and don't. Three rules turn 'someday' into today.",
+  "postCaption": "Someday is not a day of the week. Code CHRISTMAS 🎄",
+  "facts": [
+    { "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms, eligibility and end date)", "source": "", "verified": false },
+    { "claim": "'Intention-action gap' (also 'intention-behavior gap') is an established psychology term for people not acting on intentions", "source": "", "verified": false }
+  ],
+  "scenes": [
+    { "vo": "Someday is not a day of the week.",
+      "visual": [
+        { "type": "headline", "text": "SOMEDAY *IS NOT A DAY*", "w": "someday" },
+        { "type": "figure", "x": 960, "gray": true, "w": 0 },
+        { "type": "cloud", "x": 1120, "y": 470, "text": "SOMEDAY", "size": 30, "w": "not" }
+      ] },
+    { "vo": "Psychologists call it the intention-action gap. Most people mean to start. Very few actually do.",
+      "cam": [ { "w": "very", "x": 700 } ],
+      "visual": [
+        { "type": "pill", "text": "MOST PEOPLE MEAN TO START", "color": "white", "x": 560, "y": 110, "w": "most" },
+        { "type": "small", "text": "THE INTENTION-ACTION GAP", "x": 560, "y": 190, "w": "intention-action" },
+        { "type": "figure", "x": 260, "scale": 0.85, "gray": true, "w": 0 },
+        { "type": "figure", "x": 560, "scale": 0.85, "gray": true, "w": 1 },
+        { "type": "figure", "x": 860, "scale": 0.85, "gray": true, "w": 2 },
+        { "type": "cloud", "x": 300, "y": 470, "text": "LATER", "size": 30, "w": "mean" },
+        { "type": "cloud", "x": 600, "y": 470, "text": "MONDAY", "size": 30, "w": "to" },
+        { "type": "cloud", "x": 900, "y": 470, "text": "SOMEDAY", "size": 28, "w": "start." },
+        { "type": "pill", "text": "VERY FEW ACTUALLY DO", "x": 1660, "y": 110, "w": "few" },
+        { "type": "figure", "x": 1640, "w": "very", "poses": [ { "pose": "point", "w": "actually" } ] },
+        { "type": "block", "x": 1800, "size": 250, "w": "do." }
+      ] },
+    { "vo": "The ones who do follow three rules.",
+      "visual": [
+        { "type": "headline", "text": "3 *RULES*", "y": 140, "w": "three" },
+        { "type": "figure", "x": 500, "scale": 0.6, "gray": true, "tag": "SOMEDAY", "w": 0 },
+        { "type": "stairs", "n": 3, "x": 760, "w": "follow" },
+        { "type": "figure", "x": 1133, "scale": 0.5, "lift": 280, "tag": "TODAY", "pose": "up", "w": "rules." }
+      ] },
+    { "vo": "Rule one. Make it small.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 1, "of": 3, "title": "MAKE IT *SMALL*", "w": 0 } ] },
+    { "vo": "Big plans stall. Small steps get done. Start with twenty-five dollars, not a fortune, and only what you can afford to lose.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "BIG PLANS STALL. *SMALL STEPS* GET DONE.", "size": 58, "w": "big" },
+        { "type": "card", "title": "MY FIRST STEP", "y": 600, "lw": 300, "rows": [
+          { "label": "AMOUNT:", "value": "{TRADE}", "red": true, "w": "twenty-five" },
+          { "label": "NOT:", "value": "A FORTUNE", "w": "fortune," },
+          { "label": "RISK:", "value": "WHAT I CAN LOSE", "w": "afford" } ], "w": "start" }
+      ] },
+    { "vo": "Rule two. Give it a date.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 2, "of": 3, "title": "GIVE IT A *DATE*", "w": 0 } ] },
+    { "vo": "A goal without a deadline is just a wish. And this one has a deadline.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "NO DEADLINE = *JUST A WISH*", "w": "goal" },
+        { "type": "hourglass", "y": 560, "w": "deadline" },
+        { "type": "pill", "text": "THIS ONE HAS A DEADLINE", "y": 860, "w": "this" }
+      ] },
+    { "vo": "New users who sign up with code Christmas and trade twenty-five dollars get a fifty-dollar bonus, while the offer lasts. Terms apply.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*", "w": "trade" },
+        { "type": "code", "y": 560, "w": 0, "typeW": "code" },
+        { "type": "small", "text": "NEW USERS · WHILE THE OFFER LASTS · TERMS APPLY", "y": 860, "w": "while" }
+      ] },
+    { "vo": "Rule three. Set your limit.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 3, "of": 3, "title": "SET YOUR *LIMIT*", "w": 0 } ] },
+    { "vo": "Decide what you can afford to lose before you start, and stick to it. That's not fear. That's discipline.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "THAT'S NOT FEAR. *THAT'S DISCIPLINE.*", "w": "that's" },
+        { "type": "card", "title": "MY RULES", "y": 600, "lw": 520, "rows": [
+          { "label": "PICK A NUMBER", "check": true, "w": "afford" },
+          { "label": "DECIDE BEFORE", "check": true, "w": "before" },
+          { "label": "STICK TO IT", "check": true, "w": "stick" } ], "w": 0 }
+      ] },
+    { "vo": "Small. Dated. Limited. That's how someday becomes today.",
+      "visual": [
+        { "type": "headline", "text": "SOMEDAY → *TODAY*", "w": "someday" },
+        { "type": "timeline", "labels": ["SMALL", "DATED", "LIMITED", "TODAY"], "at_w": ["small.", "dated.", "limited.", "today."], "w": 0 },
+        { "type": "figure", "x": 260, "scale": 0.55, "w": 0, "moves": [ { "x": 727, "w": "dated." }, { "x": 1193, "w": "limited." }, { "x": 1660, "w": "today." } ], "poses": [ { "pose": "up", "w": "today." } ] }
+      ] },
+    { "vo": "Remember. Code Christmas. Link in bio.", "floor": false,
+      "visual": [ { "type": "endcard", "w": 0 } ] }
+  ]
+}

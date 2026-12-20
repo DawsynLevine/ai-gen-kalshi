@@ -1,0 +1,58 @@
+{
+  "title": "The $25 experiment",
+  "style": "keys",
+  "angle": "Overthinking vs experimenting: people who learn fastest run small, cheap experiments instead of planning forever.",
+  "postCaption": "Stop planning. Run the experiment. Code CHRISTMAS 🎄",
+  "facts": [
+    { "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)", "source": "", "verified": false },
+    { "claim": "Kalshi's social tab shows top traders' positions and lets you follow them", "source": "", "verified": false }
+  ],
+  "scenes": [
+    { "vo": "Most people spend years planning something they could test in a week.",
+      "visual": [
+        { "type": "headline", "text": "YEARS OF *PLANNING*", "w": "years" },
+        { "type": "figure", "x": 700, "gray": true, "w": 0 },
+        { "type": "card", "title": "MY PLAN", "x": 1250, "y": 520, "lw": 200, "vsize": 34, "lsize": 30, "gap": 24, "rows": [
+          { "label": "STEP 1:", "value": "RESEARCH", "w": "planning" },
+          { "label": "STEP 2:", "value": "MORE RESEARCH", "w": "something" },
+          { "label": "STEP 3:", "value": "SOMEDAY", "red": true, "w": "test" } ], "w": "spend" }
+      ] },
+    { "vo": "The people who learn fastest don't plan more. They run small experiments.",
+      "visual": [
+        { "type": "headline", "text": "SMALL *EXPERIMENTS*", "w": "small" },
+        { "type": "bars", "x": 960, "join": "vs", "w": 0, "bars": [
+          { "value": "PLAN", "label": "ENDLESS PLANNING", "h": 120, "w": "plan" },
+          { "value": "TEST", "label": "SMALL EXPERIMENTS", "h": 420, "red": true, "w": "experiments." } ] }
+      ] },
+    { "vo": "So here's a twenty-five dollar experiment.", "floor": false,
+      "visual": [ { "type": "chapter", "n": 25, "of": 1, "title": "THE *{TRADE}* EXPERIMENT", "w": 0 } ] },
+    { "vo": "Step one. Sign up on Kalshi with code Christmas.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "STEP 1: CODE *{CODE}*", "w": 0 },
+        { "type": "code", "y": 580, "w": 0, "typeW": "christmas." }
+      ] },
+    { "vo": "Step two. Trade twenty-five dollars, and you get a fifty-dollar bonus. Terms apply.",
+      "visual": [
+        { "type": "headline", "text": "STEP 2: TRADE *{TRADE}* → *{BONUS} BONUS*", "size": 60, "w": 0 },
+        { "type": "bars", "x": 960, "join": "→", "w": 0, "bars": [
+          { "value": "{TRADE}", "label": "YOU TRADE", "h": 220, "w": "twenty-five" },
+          { "value": "{BONUS}", "label": "BONUS", "h": 440, "red": true, "w": "fifty-dollar" } ] },
+        { "type": "small", "text": "NEW USERS · TERMS APPLY", "y": 210, "w": "terms" }
+      ] },
+    { "vo": "Step three. Watch what you learn. How prices move, what top traders do in the social tab, and how you think when it counts.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "STEP 3: *WATCH WHAT YOU LEARN*", "w": 0 },
+        { "type": "card", "title": "WHAT I LEARNED", "y": 600, "lw": 560, "rows": [
+          { "label": "HOW PRICES MOVE", "check": true, "w": "prices" },
+          { "label": "WHAT TOP TRADERS DO", "check": true, "w": "traders" },
+          { "label": "HOW I THINK UNDER PRESSURE", "check": true, "w": "counts." } ], "w": 0 }
+      ] },
+    { "vo": "Worst case, you learn something for a small price. That's still more than another year of planning.", "floor": false,
+      "visual": [
+        { "type": "headline", "text": "ONLY RISK *WHAT YOU CAN AFFORD*", "w": "worst" },
+        { "type": "pill", "text": "MORE THAN ANOTHER YEAR OF PLANNING", "color": "white", "y": 620, "w": "that's" }
+      ] },
+    { "vo": "Remember. Code Christmas. Link in bio.", "floor": false,
+      "visual": [ { "type": "endcard", "w": 0 } ] }
+  ]
+}

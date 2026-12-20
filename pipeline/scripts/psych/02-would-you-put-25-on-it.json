@@ -1,0 +1,277 @@
+{
+  "title": "Would you put $25 on it?",
+  "style": "keys",
+  "angle": "Skin in the game: having something at stake makes people think harder. Talk is cheap, conviction has a price.",
+  "postCaption": "Everyone's an expert… until you ask this. Code CHRISTMAS 🎄",
+  "facts": [
+    {
+      "claim": "Promo: new users who sign up with code CHRISTMAS and trade $25 get a $50 bonus (confirm exact terms and eligibility)",
+      "source": "",
+      "verified": false
+    },
+    {
+      "claim": "Kalshi is a CFTC-regulated prediction market where you trade yes/no contracts on events",
+      "source": "",
+      "verified": false
+    }
+  ],
+  "scenes": [
+    {
+      "vo": "Everyone's an expert, until you ask them one question.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "EVERYONE'S AN *EXPERT*",
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 560,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 1360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0
+        },
+        {
+          "type": "cloud",
+          "x": 600,
+          "y": 470,
+          "icon": "ball",
+          "w": "expert,"
+        },
+        {
+          "type": "cloud",
+          "x": 1000,
+          "y": 470,
+          "icon": "cloud",
+          "w": "until"
+        },
+        {
+          "type": "cloud",
+          "x": 1400,
+          "y": 470,
+          "icon": "chart",
+          "w": "ask"
+        }
+      ]
+    },
+    {
+      "vo": "Would you put twenty-five dollars on it?",
+      "flash": true,
+      "visual": [
+        {
+          "type": "pill",
+          "text": "WOULD YOU PUT {TRADE} ON IT?",
+          "y": 120,
+          "w": 0
+        },
+        {
+          "type": "figure",
+          "x": 560,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0,
+          "dimW": "twenty-five"
+        },
+        {
+          "type": "figure",
+          "x": 1360,
+          "scale": 0.85,
+          "gray": true,
+          "w": 0,
+          "dimW": "twenty-five"
+        },
+        {
+          "type": "figure",
+          "x": 960,
+          "w": "put",
+          "poses": [
+            {
+              "pose": "hips",
+              "w": "on"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Something changes when you have something at stake. You read more. You check the facts. You stop guessing.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "SOMETHING *AT STAKE*",
+          "w": "something"
+        },
+        {
+          "type": "card",
+          "title": "WHEN IT COUNTS",
+          "y": 600,
+          "lw": 520,
+          "rows": [
+            {
+              "label": "YOU READ MORE",
+              "check": true,
+              "w": "read"
+            },
+            {
+              "label": "YOU CHECK THE FACTS",
+              "check": true,
+              "w": "check"
+            },
+            {
+              "label": "YOU STOP GUESSING",
+              "check": true,
+              "w": "stop"
+            }
+          ],
+          "w": "changes"
+        }
+      ]
+    },
+    {
+      "vo": "That's the idea behind prediction markets. On Kalshi, every yes or no has a price, and the price is what people are willing to back.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "THE IDEA BEHIND *PREDICTION MARKETS*",
+          "w": 0,
+          "outW": "every"
+        },
+        {
+          "type": "headline",
+          "text": "EVERY YES OR NO *HAS A PRICE*",
+          "w": "every"
+        },
+        {
+          "type": "markets",
+          "y": 560,
+          "w": "kalshi,",
+          "items": [
+            {
+              "icon": "ball",
+              "q": "WILL [TEAM] WIN [GAME]?",
+              "bar": 64,
+              "w": "kalshi,"
+            },
+            {
+              "icon": "snow",
+              "q": "SNOW IN [CITY] ON [DATE]?",
+              "bar": 38,
+              "w": "yes"
+            },
+            {
+              "icon": "chart",
+              "q": "RATE CUT IN [MONTH]?",
+              "bar": 55,
+              "w": "price,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "Talk is cheap. Conviction has a price.",
+      "visual": [
+        {
+          "type": "headline",
+          "text": "TALK IS CHEAP. *CONVICTION HAS A PRICE.*",
+          "size": 60,
+          "w": 0
+        },
+        {
+          "type": "bars",
+          "x": 960,
+          "join": "vs",
+          "w": 0,
+          "bars": [
+            {
+              "value": "$0",
+              "label": "TALK",
+              "h": 40,
+              "w": "talk"
+            },
+            {
+              "value": "{TRADE}",
+              "label": "CONVICTION",
+              "h": 420,
+              "red": true,
+              "w": "conviction"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "vo": "If you want to test yours, start small. Sign up with code Christmas, trade twenty-five dollars, and get a fifty-dollar bonus. Terms apply.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "START *SMALL*",
+          "w": 0,
+          "outW": "sign"
+        },
+        {
+          "type": "headline",
+          "text": "TRADE *{TRADE}* → GET A *{BONUS} BONUS*",
+          "w": "sign"
+        },
+        {
+          "type": "code",
+          "y": 560,
+          "w": "sign",
+          "typeW": "christmas,"
+        },
+        {
+          "type": "small",
+          "text": "NEW USERS · TERMS APPLY",
+          "y": 860,
+          "w": "terms"
+        }
+      ]
+    },
+    {
+      "vo": "And only put in what you can afford to lose.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "headline",
+          "text": "ONLY WHAT YOU *CAN AFFORD TO LOSE*",
+          "y": 500,
+          "w": 0
+        },
+        {
+          "type": "small",
+          "text": "SET YOUR LIMIT BEFORE YOU START",
+          "y": 600,
+          "w": "afford"
+        }
+      ]
+    },
+    {
+      "vo": "Remember. Code Christmas. Link in bio.",
+      "floor": false,
+      "visual": [
+        {
+          "type": "endcard",
+          "w": 0
+        }
+      ]
+    }
+  ]
+}
