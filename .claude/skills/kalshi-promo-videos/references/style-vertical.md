@@ -1,6 +1,6 @@
 # Vertical monochrome style (9:16) — lib/motion.js
 
-1080×1920, used by scripts without `"style"`. Look from the IMG_1478 reference: black/white documentary feel, glowing pawn figures, glowing monospace numbers (JetBrains Mono), boxed micro-labels, karaoke captions (6 words per chunk, spoken words white, upcoming gray, current word enlarged), white flash on big beats, AD tag on scenes with `"ad": true`. Elements stack top-down from y=330 unless given `y`.
+1080×1920, used by scripts without `"style"`. Look from the IMG_1478 reference: black/white documentary feel, glowing pawn figures, glowing monospace numbers (JetBrains Mono), boxed micro-labels, karaoke captions (6 words per chunk, spoken words white, upcoming gray, current word enlarged), white flash on big beats, AD tag on scenes with `"ad": true` only if `config.json` has `adTag: true` (currently off). Keep `"ad": true` on promo scenes anyway; the build checks for it. Elements stack top-down from y=330 unless given `y`.
 
 Scene fields: `vo`, `visual`, `flash` (white flash), `ad` (AD tag; required on promo scenes).
 Timing: `w` (word number or word), `at`; animation from `move`/`anim` or the type default.

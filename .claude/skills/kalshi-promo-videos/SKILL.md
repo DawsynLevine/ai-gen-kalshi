@@ -30,6 +30,7 @@ Read the reference that matches the task before you start:
 - **Engaging, not a fact dump.** History/documentary scripts were called "boring and dull". What landed: a relatable comedy skit ("Everyone has a friend like Mike") and **psychological motivation** scripts (intention-action gap, skin in the game, loss aversion, small experiments). Lead with a hook about the viewer, make the code the payoff.
 - **Style source of truth:** the red "7 Keys" reference (`ssstik.io_1797709006768.mp4`): 16:9, black dot-grid stage, glowing white figures, one red accent, bold uppercase headlines with red keywords, numbered chapter circles, glowing cards, "REMEMBER / …" end card. This is the `keys` style and the default for new work.
 - **Voice:** Sarah, dramatic and slower (already the default in `config.json`). Smooth flow, no dead air, but natural beats between sentences.
+- **No AD box on screen.** Disclosure goes in the post description (`#ad`, from the generated `.txt`) plus the platform's branded-content toggle.
 - **Music:** none. The user adds TikTok sounds in the app. They rejected AI-generated music; don't offer it again unless asked.
 - **Review before applying:** when changing the voice or a big setting, send samples first and wait for a pick.
 - **Deliverables:** commit to GitHub (`DawsynLevine/ai-gen-kalshi`), copy finished videos to `mockups/NN-name/` (`preview-voiced.mp4` + `post-caption.txt`), push, and send the file with SendUserFile. The user's PC folder ("ai-gen kalshi vids landonxdawsyn") is not reachable from cloud sessions; they download from GitHub.

@@ -95,8 +95,8 @@ function check(script) {
       const dur = s.end - s.start;
       const html = path.join(work, 'scene.html');
       if (keys) fs.writeFileSync(html, K.scenePage(K.build(s.sc.visual || [], cfg, rel),
-        { dur, floor: s.sc.floor !== false, cam: (s.sc.cam || []).map(c => ({ t: c.w != null ? rel(c.w) : c.at, x: c.x })) }));
-      else fs.writeFileSync(html, M.scenePage(M.build(s.sc.visual || [], cfg, rel), caps, { dur, flash: s.sc.flash, ad: s.sc.ad }));
+        { dur, ad: cfg.adTag !== false, floor: s.sc.floor !== false, cam: (s.sc.cam || []).map(c => ({ t: c.w != null ? rel(c.w) : c.at, x: c.x })) }));
+      else fs.writeFileSync(html, M.scenePage(M.build(s.sc.visual || [], cfg, rel), caps, { dur, flash: s.sc.flash, ad: s.sc.ad && cfg.adTag !== false }));
       await page.goto('file://' + html);
       await page.evaluate(() => document.fonts.ready);
       await page.evaluate(() => init());

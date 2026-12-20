@@ -1,6 +1,6 @@
 # "keys" style (16:9, default) — lib/keys.js
 
-Modeled on the red "7 Keys" reference. 1920×1080, 30 fps. Black stage with a faint dot grid, vignette, dashed floor line at y=965, slow push-in, quick fade from black at each scene start, "AD" tag top-right on every frame. Fonts: Inter 800 (headlines), letter-spaced Inter 700 (small labels). One accent: red `#ff2b1c` with glow. No karaoke captions (headlines carry the words).
+Modeled on the red "7 Keys" reference. 1920×1080, 30 fps. Black stage with a faint dot grid, vignette, dashed floor line at y=965, slow push-in, quick fade from black at each scene start. No on-screen AD box (`adTag: false` in config; set it to true to bring it back). Fonts: Inter 800 (headlines), letter-spaced Inter 700 (small labels). One accent: red `#ff2b1c` with glow. No karaoke captions (headlines carry the words).
 
 ## Script shape
 ```json

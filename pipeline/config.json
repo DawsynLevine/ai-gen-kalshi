@@ -21,5 +21,6 @@
     "sentenceGap": 0.24,
     "commaGap": 0.12,
     "wordGap": 0.06
-  }
+  },
+  "adTag": false
 }
