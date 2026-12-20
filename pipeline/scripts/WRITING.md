@@ -52,3 +52,10 @@ Other emphasis tools: `count` on any `big` number, `stamp` for the verdict word 
 - Real events only. Every claim goes in `facts` with a source, and the build refuses until all are `"verified": true`.
 - No "you'll make money," no "free money," no "guaranteed," no "copy traders to win."
 - The story's meaning is about odds and uncertainty, never "get rich."
+
+## Writing for voice flow
+The build trims every pause automatically (config `tighten`: 0.12 s after a sentence, 0.07 s after a comma, 0.04 s between words) and reads at `speed` 1.1. The script still shapes the rhythm:
+- Fewer full stops. Join short beats with commas or "and" when they belong together ("It was sixty degrees, and Mike didn't even blink").
+- No "…" or "—" for drama; the trimmer flattens them anyway, so write the punch into the words.
+- Keep one-word sentences for real punchlines only ("Nothing."), one or two per video.
+- Read it out loud once: if you'd take a breath mid-line, split the line there.

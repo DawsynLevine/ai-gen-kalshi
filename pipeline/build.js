@@ -58,7 +58,10 @@ function check(script) {
     const text = script.scenes.map(s => s.vo.trim()).join(' ');
     let voice = null, words;
     if (DRAFT) words = T.estimate(text);
-    else { const r = T.synthesize(text, voiceCfg, work); voice = r.audio; words = r.words; }
+    else {
+      const r = T.synthesize(text, voiceCfg, work); voice = r.audio; words = r.words;
+      if (cfg.tighten !== false) { const t = T.tighten(voice, words, work, cfg.tighten || {}); voice = t.audio; words = t.words; console.log(`  voice: removed ${t.removed.toFixed(1)}s of pauses`); }
+    }
     const total = text.split(/\s+/).filter(Boolean).length;
     if (words.length !== total) throw new Error(`${slug}: word timing mismatch (${words.length} vs ${total})`);
 

@@ -60,3 +60,8 @@ Tokens: `{CODE}`, `{BONUS}`, `{BONUS_SPOKEN}`, `{TRADE}` are filled from config.
 - Pivot line into the promo ("this one's in plain sight"), then: code → trade $25 / get bonus → risk line → end card.
 - No income claims, no "free money," no "guaranteed," no copy-trading-to-profit claims.
 - Vary the story and hook for each account; don't post the same video on 10 accounts.
+
+## Voice flow
+- `elevenlabs.speed` (0.7–1.2, default here 1.1) speeds the read without changing the voice.
+- `tighten` shrinks pauses to `sentenceGap` / `commaGap` / `wordGap` seconds. It only cuts audio that is actually silent, and shifts captions and animations to match. Set `"tighten": false` to turn it off.
+- Changing `speed`, `stability` or `style` makes a new voice file (costs credits); `tighten` works on cached audio for free.

@@ -11,9 +11,15 @@
   "elevenlabs": {
     "voiceId": "JBFqnCBsd6RMkjVDRZzb",
     "modelId": "eleven_multilingual_v2",
-    "stability": 0.4,
+    "stability": 0.5,
     "similarityBoost": 0.8,
-    "style": 0.3
+    "style": 0.35,
+    "speed": 1.1
   },
-  "musicVolume": 0.12
+  "musicVolume": 0.12,
+  "tighten": {
+    "sentenceGap": 0.12,
+    "commaGap": 0.07,
+    "wordGap": 0.04
+  }
 }
